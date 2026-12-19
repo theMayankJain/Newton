@@ -1,0 +1,101 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 592 432 592" width="432" height="592">
+<defs>
+    <style>
+      .ink {
+        stroke: #111111;
+        stroke-width: 8px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .ink-thick {
+        stroke: #111111;
+        stroke-width: 9px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .ink-med {
+        stroke: #111111;
+        stroke-width: 7px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+<g id="crate">
+    <!-- Foreshortened Top Wooden Lid Plane (Low 3/4 Angle) -->
+    <polygon class="ink-thick" fill="#A6704E" points="68,772 132,724 372,724 312,772" />
+    <!-- Top Lid Plank Seams -->
+    <line class="ink-med" x1="100" y1="748" x2="342" y2="748" />
+
+    <!-- Right-Side 3/4 Depth Wall (Cel-Shaded Darker Wood #693F26) -->
+    <polygon class="ink-thick" fill="#693F26" points="312,772 372,724 372,996 312,1052" />
+    <!-- Right Wall Horizontal Plank Seams -->
+    <line class="ink-med" x1="312" y1="842" x2="372" y2="792" />
+    <line class="ink-med" x1="312" y1="912" x2="372" y2="860" />
+    <line class="ink-med" x1="312" y1="982" x2="372" y2="928" />
+    <!-- Right Wall Outer Framing Border -->
+    <polygon class="ink-med" fill="#57321C" points="312,772 328,759 328,1037 312,1052" />
+    <polygon class="ink-med" fill="#57321C" points="356,737 372,724 372,996 356,1011" />
+
+    <!-- Main Front Face Horizontal Planks (#8B5A3C) -->
+    <rect class="ink-thick" fill="#8B5A3C" x="68" y="772" width="244" height="280" />
+    <!-- Cel-Shaded Inner Frame Shadow along Top & Left of Recessed Planks -->
+    <rect fill="#6E4328" x="104" y="808" width="172" height="18" />
+    <rect fill="#6E4328" x="104" y="808" width="16" height="208" />
+
+    <!-- Horizontal Plank Lines on Front Face -->
+    <line class="ink-med" x1="104" y1="860" x2="276" y2="860" />
+    <line class="ink-med" x1="104" y1="912" x2="276" y2="912" />
+    <line class="ink-med" x1="104" y1="964" x2="276" y2="964" />
+
+    <!-- Diagonal Cross-Bracing Planks (X-Brace across Front Face) -->
+    <!-- Back Diagonal Plank (Bottom-Left to Top-Right) -->
+    <polygon class="ink" fill="#9E6846" points="98,996 254,802 282,824 126,1018" />
+    <polygon fill="#784B2F" points="114,1008 270,814 282,824 126,1018" />
+    <polygon class="ink" fill="none" points="98,996 254,802 282,824 126,1018" />
+
+    <!-- Front Diagonal Plank (Top-Left to Bottom-Right) -->
+    <polygon class="ink" fill="#A6704E" points="126,802 282,996 254,1018 98,824" />
+    <polygon fill="#7D4E31" points="98,824 254,1018 264,1010 108,816" />
+    <polygon class="ink" fill="none" points="126,802 282,996 254,1018 98,824" />
+
+    <!-- Outer Framing Perimeter Planks (Top, Bottom, Left, Right Borders) -->
+    <!-- Left Vertical Frame Post -->
+    <rect class="ink" fill="#9E6846" x="68" y="772" width="38" height="280" />
+    <rect fill="#B57D58" x="72" y="776" width="10" height="272" />
+    <rect class="ink" fill="none" x="68" y="772" width="38" height="280" />
+
+    <!-- Right Vertical Frame Post -->
+    <rect class="ink" fill="#9E6846" x="274" y="772" width="38" height="280" />
+    <rect fill="#784B2F" x="298" y="776" width="10" height="272" />
+    <rect class="ink" fill="none" x="274" y="772" width="38" height="280" />
+
+    <!-- Top Horizontal Frame Beam -->
+    <rect class="ink" fill="#A6704E" x="68" y="772" width="244" height="38" />
+    <rect fill="#BD8560" x="72" y="776" width="236" height="10" />
+    <rect class="ink" fill="none" x="68" y="772" width="244" height="38" />
+
+    <!-- Bottom Horizontal Frame Beam -->
+    <rect class="ink" fill="#9E6846" x="68" y="1014" width="244" height="38" />
+    <rect fill="#73472B" x="72" y="1038" width="236" height="10" />
+    <rect class="ink" fill="none" x="68" y="1014" width="244" height="38" />
+
+    <!-- Iron Nails (2 at Each Corner + Center Cross-Brace Nail) -->
+    <g fill="#4A525D" class="ink-med">
+      <!-- Top-Left Corner Nails -->
+      <circle cx="84" cy="791" r="5" />
+      <circle cx="100" cy="791" r="5" />
+      <!-- Top-Right Corner Nails -->
+      <circle cx="280" cy="791" r="5" />
+      <circle cx="296" cy="791" r="5" />
+      <!-- Bottom-Left Corner Nails -->
+      <circle cx="84" cy="1033" r="5" />
+      <circle cx="100" cy="1033" r="5" />
+      <!-- Bottom-Right Corner Nails -->
+      <circle cx="280" cy="1033" r="5" />
+      <circle cx="296" cy="1033" r="5" />
+      <!-- Center X-Brace Nail -->
+      <circle cx="190" cy="912" r="6" />
+    </g>
+  </g>
+</svg>

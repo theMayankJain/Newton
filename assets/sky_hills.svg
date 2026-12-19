@@ -1,0 +1,216 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs>
+    <style>
+      .ink {
+        stroke: #111111;
+        stroke-width: 8px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .ink-thick {
+        stroke: #111111;
+        stroke-width: 9px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .ink-med {
+        stroke: #111111;
+        stroke-width: 7px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .ink-apple {
+        stroke: #111111;
+        stroke-width: 6.5px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+
+    <!-- Reusable Shapely Cartoon Apple (Dual-lobed, top dimple, stem, leaf & cel shading) -->
+    <g id="shapely-apple">
+      <!-- Hanging Stem -->
+      <path class="ink-apple" fill="none" d="M 0 -17 C -1 -26, 3 -34, 7 -38" />
+      <!-- Cute Green Leaf -->
+      <path class="ink-apple" fill="#5BB846" d="M 2 -25 C 10 -34, 24 -33, 28 -23 C 20 -15, 8 -16, 2 -25 Z" />
+      <!-- Shapely Apple Body (#D93832) -->
+      <path class="ink-apple" fill="#D93832" d="
+        M 0 -16
+        C -9 -24, -25 -20, -27 -3
+        C -29 14, -17 26, -5 27
+        C -1 27, 0 23, 0 23
+        C 0 23, 1 27, 5 27
+        C 17 26, 29 14, 27 -3
+        C 25 -20, 9 -24, 0 -16 Z" />
+      <!-- Cel-Shaded Dark Red Underside (#9E1F1B) -->
+      <path fill="#9E1F1B" d="
+        M 21 -14
+        C 24 3, 14 19, 2 22
+        C -6 24, -15 21, -21 14
+        C -15 22, -9 27, -5 27
+        C -1 27, 0 23, 0 23
+        C 0 23, 1 27, 5 27
+        C 17 26, 29 14, 27 -3
+        C 26 -8, 24 -11, 21 -14 Z" />
+      <!-- Glossy Specular Highlights -->
+      <ellipse fill="#FF8A85" cx="-13" cy="-4" rx="5.5" ry="10" transform="rotate(22 -13 -4)" />
+      <ellipse fill="#FFFFFF" cx="-14" cy="-7" rx="2.5" ry="4.5" transform="rotate(22 -14 -7)" />
+      <!-- Re-stroke Apple Outline & Top Dimple -->
+      <path class="ink-apple" fill="none" d="
+        M 0 -16
+        C -9 -24, -25 -20, -27 -3
+        C -29 14, -17 26, -5 27
+        C -1 27, 0 23, 0 23
+        C 0 23, 1 27, 5 27
+        C 17 26, 29 14, 27 -3
+        C 25 -20, 9 -24, 0 -16 Z" />
+      <path class="ink-apple" fill="none" d="M -8 -15 C -3 -11, 3 -11, 8 -15" />
+    </g>
+  </defs>
+<g id="sky-hills">
+    <!-- Light Blue Sky (#87CEEB) + Soft Horizon Band (Tileable 0..1600) -->
+    <path fill="#87CEEB" d="M 0 0 L 1600 0 L 1600 710 L 0 710 Z" />
+    <path fill="#AEE0F7" d="M 0 380 L 1600 380 L 1600 710 L 0 710 Z" />
+
+    <!-- 4 Fluffy Cartoon Clouds -->
+    <!-- Cloud 1 (Left-Center) -->
+    <g id="cloud-1">
+      <path class="ink-med" fill="#FFFFFF" d="
+        M 140 175
+        C 125 148 152 118 182 128
+        C 202 92 262 88 288 122
+        C 324 112 362 138 352 172
+        C 376 186 368 222 336 222
+        L 154 222
+        C 122 222 116 188 140 175 Z" />
+      <path fill="#D4ECF7" d="
+        M 132 204 C 166 212 314 212 354 200
+        C 362 212 350 222 336 222 L 154 222
+        C 132 222 124 212 132 204 Z" />
+      <path class="ink-med" fill="none" d="
+        M 140 175
+        C 125 148 152 118 182 128
+        C 202 92 262 88 288 122
+        C 324 112 362 138 352 172
+        C 376 186 368 222 336 222
+        L 154 222
+        C 122 222 116 188 140 175 Z" />
+    </g>
+
+    <!-- Cloud 2 (Center-Left High) -->
+    <g id="cloud-2">
+      <path class="ink-med" fill="#FFFFFF" d="
+        M 570 125
+        C 556 102 580 76 608 84
+        C 626 52 680 50 704 80
+        C 736 72 770 94 762 124
+        C 782 136 774 168 746 168
+        L 582 168
+        C 554 168 548 138 570 125 Z" />
+      <path fill="#D4ECF7" d="
+        M 564 152 C 594 158 728 158 764 148
+        C 770 158 760 168 746 168 L 582 168
+        C 564 168 556 158 564 152 Z" />
+      <path class="ink-med" fill="none" d="
+        M 570 125
+        C 556 102 580 76 608 84
+        C 626 52 680 50 704 80
+        C 736 72 770 94 762 124
+        C 782 136 774 168 746 168
+        L 582 168
+        C 554 168 548 138 570 125 Z" />
+    </g>
+
+    <!-- Cloud 3 (Center-Right) -->
+    <g id="cloud-3">
+      <path class="ink-med" fill="#FFFFFF" d="
+        M 960 198
+        C 942 166 976 132 1016 144
+        C 1042 98 1118 95 1150 138
+        C 1192 126 1242 156 1230 196
+        C 1260 210 1250 254 1212 254
+        L 976 254
+        C 938 254 930 212 960 198 Z" />
+      <path fill="#D4ECF7" d="
+        M 948 234 C 992 244 1186 244 1236 230
+        C 1246 244 1232 254 1212 254 L 976 254
+        C 948 254 940 242 948 234 Z" />
+      <path class="ink-med" fill="none" d="
+        M 960 198
+        C 942 166 976 132 1016 144
+        C 1042 98 1118 95 1150 138
+        C 1192 126 1242 156 1230 196
+        C 1260 210 1250 254 1212 254
+        L 976 254
+        C 938 254 930 212 960 198 Z" />
+    </g>
+
+    <!-- Cloud 4 (Far Right) -->
+    <g id="cloud-4">
+      <path class="ink-med" fill="#FFFFFF" d="
+        M 1365 135
+        C 1352 114 1374 90 1400 98
+        C 1416 68 1466 66 1488 94
+        C 1518 86 1548 108 1540 134
+        C 1560 146 1552 174 1526 174
+        L 1378 174
+        C 1352 174 1346 146 1365 135 Z" />
+      <path fill="#D4ECF7" d="
+        M 1358 158 C 1388 166 1508 166 1542 156
+        C 1548 166 1538 174 1526 174 L 1378 174
+        C 1358 174 1352 164 1358 158 Z" />
+      <path class="ink-med" fill="none" d="
+        M 1365 135
+        C 1352 114 1374 90 1400 98
+        C 1416 68 1466 66 1488 94
+        C 1518 86 1548 108 1540 134
+        C 1560 146 1552 174 1526 174
+        L 1378 174
+        C 1352 174 1346 146 1365 135 Z" />
+    </g>
+
+    <!-- DISTANT ROLLING HILLS (Seamlessly Tileable: y=510 at x=0 and x=1600) -->
+    <path fill="#78BA54" d="
+      M 0 510
+      C 140 510, 260 410, 460 410
+      C 680 410, 820 555, 1040 555
+      C 1240 555, 1380 445, 1500 485
+      C 1545 500, 1570 510, 1600 510
+      L 1600 710 L 0 710 Z" />
+    <path fill="#90D46A" d="
+      M 220 458 C 310 418, 390 410, 460 410
+      C 540 410, 620 426, 700 456
+      C 610 436, 530 428, 460 428
+      C 380 428, 300 438, 220 458 Z" />
+    <path class="ink" fill="none" d="
+      M 0 510
+      C 140 510, 260 410, 460 410
+      C 680 410, 820 555, 1040 555
+      C 1240 555, 1380 445, 1500 485
+      C 1545 500, 1570 510, 1600 510" />
+
+    <!-- MIDGROUND ROLLING HILLS (Seamlessly Tileable: y=600 at x=0 and x=1600) -->
+    <path fill="#5BB846" d="
+      M 0 600
+      C 160 600, 280 655, 480 655
+      C 710 655, 860 520, 1120 520
+      C 1340 520, 1460 600, 1600 600
+      L 1600 710 L 0 710 Z" />
+    <path fill="#75D45E" d="
+      M 860 568 C 950 532, 1030 520, 1120 520
+      C 1220 520, 1310 536, 1400 564
+      C 1300 546, 1210 538, 1120 538
+      C 1030 538, 945 548, 860 568 Z" />
+    <path fill="#489C35" d="
+      M 0 665
+      C 160 665, 280 690, 480 690
+      C 710 690, 860 630, 1120 630
+      C 1340 630, 1460 665, 1600 665
+      L 1600 710 L 0 710 Z" />
+    <path class="ink" fill="none" d="
+      M 0 600
+      C 160 600, 280 655, 480 655
+      C 710 655, 860 520, 1120 520
+      C 1340 520, 1460 600, 1600 600" />
+  </g>
+</svg>

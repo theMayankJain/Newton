@@ -1,0 +1,80 @@
+﻿<svg viewBox="0 0 864 1184" width="864" height="1184" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  
+
+  <!-- Campfire Logs -->
+  <g stroke="#111111" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Back Left Log -->
+    <path d="M 275 995 L 555 1038 L 568 1015 L 288 972 Z" fill="#6D4C3D" />
+    <ellipse cx="281" cy="983" rx="10" ry="13" transform="rotate(10 281 983)" fill="#9E7663" />
+    <!-- Front Right Log -->
+    <path d="M 575 992 L 295 1038 L 282 1015 L 562 970 Z" fill="#7D5847" />
+    <ellipse cx="569" cy="981" rx="10" ry="13" transform="rotate(-10 569 981)" fill="#9E7663" />
+    <!-- Wood Grain Lines -->
+    <line x1="345" y1="1015" x2="415" y2="1004" stroke-width="4" />
+    <line x1="455" y1="998" x2="515" y2="988" stroke-width="4" />
+  </g>
+
+  <!-- Cauldron Legs -->
+  <g fill="#2E323B" stroke="#111111" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Left Leg -->
+    <path d="M 285 880 L 258 968 Q 255 985 275 985 L 295 985 L 325 900 Z" />
+    <!-- Right Leg -->
+    <path d="M 579 880 L 606 968 Q 609 985 589 985 L 569 985 L 539 900 Z" />
+    <!-- Center Back Leg -->
+    <path d="M 412 910 L 416 975 Q 432 985 448 975 L 452 910 Z" />
+  </g>
+
+  <!-- Cauldron Side Handles (Rings) -->
+  <g fill="none" stroke="#111111" stroke-linecap="round">
+    <!-- Left Ring -->
+    <circle cx="215" cy="715" r="34" stroke-width="16" />
+    <circle cx="215" cy="715" r="34" stroke="#454B59" stroke-width="6" />
+    <!-- Right Ring -->
+    <circle cx="649" cy="715" r="34" stroke-width="16" />
+    <circle cx="649" cy="715" r="34" stroke="#454B59" stroke-width="6" />
+  </g>
+
+  <!-- Cauldron Main Pot Body -->
+  <path d="M 265 595 C 205 660, 195 795, 255 875 C 315 945, 549 945, 609 875 C 669 795, 659 660, 599 595 Z" fill="#363B47" stroke="#111111" stroke-width="10" stroke-linejoin="round" />
+
+  <!-- Subtle Metal Highlight & Shading on Cauldron -->
+  <path d="M 255 665 C 232 720, 235 790, 272 845" fill="none" stroke="#565E70" stroke-width="10" stroke-linecap="round" />
+  <circle cx="288" cy="865" r="5" fill="#565E70" />
+  <!-- Rivets -->
+  <g fill="#22252C" stroke="#111111" stroke-width="4">
+    <circle cx="268" cy="665" r="7" />
+    <circle cx="596" cy="665" r="7" />
+  </g>
+
+  <!-- Cauldron Rim (Back Edge) -->
+  <ellipse cx="432" cy="590" rx="182" ry="44" fill="#23262E" stroke="#111111" stroke-width="10" />
+
+  <!-- Bubbling Green Alchemy Potion Inside Rim -->
+  <ellipse cx="432" cy="595" rx="164" ry="33" fill="#63C74D" stroke="#111111" stroke-width="7" />
+
+  <!-- Potion Bubbles Inside Rim -->
+  <g fill="#8CE667" stroke="#111111" stroke-width="6">
+    <circle cx="345" cy="585" r="18" />
+    <circle cx="405" cy="575" r="24" />
+    <circle cx="468" cy="580" r="20" />
+    <circle cx="525" cy="588" r="15" />
+    <circle cx="380" cy="598" r="14" />
+    <circle cx="445" cy="596" r="17" />
+  </g>
+  <!-- Bubble Shine Highlights -->
+  <g fill="none" stroke="#E4FFD6" stroke-width="4" stroke-linecap="round">
+    <path d="M 396 566 Q 405 562 414 567" />
+    <path d="M 460 572 Q 468 569 474 574" />
+    <path d="M 338 578 Q 344 575 350 579" />
+  </g>
+
+  <!-- Cauldron Rim (Front Lip) & Overflowing Ooze -->
+  <path d="M 248 590 C 248 622, 616 622, 616 590 L 616 608 C 616 642, 248 642, 248 608 Z" fill="#363B47" stroke="#111111" stroke-width="9" stroke-linejoin="round" />
+
+  <!-- Dripping Potion Ooze Over Front Rim -->
+  <path d="M 318 614 C 335 618, 355 618, 372 615 C 378 635, 374 678, 362 678 C 350 678, 352 642, 342 642 C 332 642, 336 705, 322 705 C 308 705, 314 635, 318 614 Z" fill="#63C74D" stroke="#111111" stroke-width="7" stroke-linejoin="round" />
+  <path d="M 515 614 C 528 616, 542 616, 552 612 C 555 632, 554 662, 543 662 C 532 662, 535 632, 526 632 C 518 632, 515 622, 515 614 Z" fill="#63C74D" stroke="#111111" stroke-width="7" stroke-linejoin="round" />
+
+  </svg>
+

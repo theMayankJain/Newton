@@ -1,0 +1,104 @@
+<svg viewBox="0 0 864 1184" width="864" height="1184" xmlns="http://www.w3.org/2000/svg">
+  <!-- Ground Shadow Lines -->
+  <g stroke="#111111" stroke-width="4" stroke-linecap="round">
+    <line x1="220" y1="1102" x2="290" y2="1095" />
+    <line x1="265" y1="1108" x2="345" y2="1097" />
+    <line x1="390" y1="1102" x2="480" y2="1092" />
+    <line x1="392" y1="1109" x2="515" y2="1095" />
+    <line x1="482" y1="1109" x2="515" y2="1105" />
+    <line x1="575" y1="1097" x2="598" y2="1095" />
+    <line x1="560" y1="1105" x2="635" y2="1098" />
+  </g>
+
+  <!-- Legs & Feet (Stickman Style) -->
+  <g fill="none" stroke="#111111" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 342 930 Q 355 1015 316 1102" />
+    <path d="M 518 925 Q 535 1005 524 1085" />
+  </g>
+  <ellipse cx="334" cy="1104" rx="26" ry="11" transform="rotate(10 334 1104)" fill="#111111" />
+  <ellipse cx="544" cy="1088" rx="26" ry="11" transform="rotate(8 544 1088)" fill="#111111" />
+
+  <!-- Arms & Hands (Stickman Style) -->
+  <g fill="none" stroke="#111111" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 290 715 Q 220 795 165 725" />
+    <path d="M 532 695 Q 615 785 675 690" />
+  </g>
+  <path d="M 165 725 C 150 725, 132 715, 130 705 C 128 698, 138 698, 145 705 C 152 712, 162 712, 165 702 C 168 692, 176 695, 175 705 C 174 715, 172 722, 165 725 Z" fill="#111111" />
+  <path d="M 675 690 C 690 690, 705 680, 707 670 C 709 663, 699 663, 692 670 C 685 677, 675 677, 672 667 C 669 657, 661 660, 662 670 C 663 680, 668 687, 675 690 Z" fill="#111111" />
+
+  <!-- Coat & Cravat -->
+  <g stroke="#111111" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M 315 655 L 520 655 L 550 895 Q 520 925 485 935 L 462 895 L 435 938 Q 360 938 298 912 Q 290 780 315 655 Z" fill="#514E6E" />
+    <path d="M 455 750 L 462 895" fill="none" />
+    <path d="M 340 655 L 348 708 L 395 718 L 418 755 L 435 735 L 365 655 Z" fill="#514E6E" />
+    <path d="M 522 655 L 538 685 L 502 708 L 492 738 L 478 725 L 505 655 Z" fill="#514E6E" />
+    <path d="M 365 655 Q 435 675 505 655 L 492 715 L 420 715 Z" fill="#FBF9F5" />
+    <path d="M 424 670 L 482 670 L 496 752 Q 488 765 478 756 Q 465 772 452 758 Q 438 770 428 756 Q 418 762 418 748 Z" fill="#FBF9F5" />
+    <path d="M 442 680 L 438 748 M 456 680 L 456 752 M 470 680 L 474 748" fill="none" stroke-width="4" />
+  </g>
+
+  <g stroke="#111111" stroke-width="4" fill="none">
+    <circle cx="442" cy="795" r="5" />
+    <circle cx="445" cy="832" r="5" />
+    <circle cx="448" cy="870" r="5" />
+    <line x1="472" y1="792" x2="482" y2="792" stroke-linecap="round" />
+    <line x1="474" y1="830" x2="484" y2="830" stroke-linecap="round" />
+    <line x1="476" y1="868" x2="486" y2="868" stroke-linecap="round" />
+  </g>
+
+  <!-- Back Layer of Wig -->
+  <path d="M 520 340 C 570 335, 600 370, 595 410 C 625 430, 635 475, 610 505 C 635 535, 630 575, 608 595 C 632 625, 625 668, 590 682 C 570 692, 545 685, 535 670 Z" fill="#E3E2DF" stroke="#111111" stroke-width="9" stroke-linejoin="round" />
+
+  <!-- Head -->
+  <ellipse cx="440" cy="495" rx="155" ry="165" fill="#F9CEAA" stroke="#111111" stroke-width="10" />
+  <path d="M 380 445 L 422 432" fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round" />
+  <path d="M 432 422 Q 436 428 432 434" fill="none" stroke="#111111" stroke-width="3" stroke-linecap="round" />
+  <path d="M 505 412 Q 525 398 542 414" fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round" />
+  <ellipse cx="414" cy="482" rx="13" ry="16" fill="#111111" />
+  <ellipse cx="526" cy="476" rx="13" ry="16" fill="#111111" />
+  <path d="M 428 552 C 425 532, 465 518, 505 524 C 495 535, 495 542, 502 548 C 475 548, 445 562, 428 552 Z" fill="#111111" stroke="#111111" stroke-width="5" stroke-linejoin="round" />
+  <path d="M 432 550 C 442 538, 462 538, 472 548 C 456 555, 440 555, 432 550 Z" fill="#D96B66" />
+
+  <!-- Front & Top Wig Curls -->
+  <path d="M 315 695 C 285 715, 240 695, 245 660 C 210 655, 195 615, 218 585 C 185 560, 185 505, 222 480 C 205 445, 220 405, 255 390 C 250 345, 290 315, 330 320 C 350 280, 405 270, 440 295 C 475 275, 535 280, 555 322 C 588 332, 608 368, 588 400 C 565 385, 540 385, 515 390 C 490 390, 468 380, 455 362 C 435 395, 385 412, 348 405 C 355 422, 345 440, 322 448 C 335 475, 332 510, 312 528 C 338 550, 342 588, 322 612 C 348 632, 352 675, 315 695 Z" fill="#E3E2DF" stroke="#111111" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <g fill="none" stroke="#8C8B88" stroke-width="3.5" stroke-linecap="round">
+    <path d="M 370 328 Q 390 315 410 326" />
+    <path d="M 380 338 Q 395 330 408 338" />
+    <path d="M 488 338 Q 505 328 522 340" />
+    <path d="M 495 348 Q 508 342 518 350" />
+    <path d="M 285 375 Q 275 390 282 405" />
+    <path d="M 295 382 Q 288 392 293 402" />
+    <path d="M 248 432 Q 242 445 248 455" />
+    <path d="M 258 436 Q 254 445 258 452" />
+    <path d="M 242 505 Q 225 520 232 542 Q 238 555 250 552" />
+    <path d="M 245 520 Q 238 530 245 538" />
+    <path d="M 295 480 Q 305 500 288 515 Q 275 528 282 545" />
+    <path d="M 240 605 Q 252 618 245 632 Q 238 645 252 655" />
+    <path d="M 295 595 Q 308 612 295 628 Q 285 642 298 658" />
+    <path d="M 565 590 Q 555 605 565 618 Q 575 632 562 645" />
+    <path d="M 588 595 Q 598 610 588 625" />
+  </g>
+
+  <!-- Red Apple (Bonking Head) -->
+  <g stroke="#111111" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M 465 225 C 440 205, 405 225, 408 265 C 410 302, 442 325, 465 322 C 488 325, 520 302, 522 265 C 525 225, 490 205, 465 225 Z" fill="#D93832" stroke-width="8" />
+    <path d="M 426 245 Q 422 260 426 272" fill="none" stroke="#F48A84" stroke-width="5" />
+    <path d="M 452 232 Q 465 240 478 232" fill="none" stroke-width="5" />
+    <path d="M 465 234 Q 468 212 482 202 L 490 208 Q 478 218 472 234 Z" fill="#6D4C3D" stroke-width="5" />
+    <path d="M 480 222 C 495 208, 522 212, 535 224 C 518 236, 495 236, 480 222 Z" fill="#559E44" stroke-width="6" />
+    <path d="M 485 222 L 518 223" fill="none" stroke-width="3" />
+  </g>
+
+  <!-- Impact / Motion Lines -->
+  <g fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round">
+    <path d="M 380 245 L 340 222" />
+    <path d="M 388 212 L 318 118" />
+    <path d="M 405 195 L 378 145" />
+    <path d="M 442 192 L 452 168" />
+  </g>
+
+  <!-- "BONK!" Comic Text -->
+  <g transform="translate(550, 210) rotate(-16)" fill="#111111" font-family="'Comic Sans MS', 'Chalkboard SE', 'Marker Felt', sans-serif" font-weight="bold" font-size="56">
+    <text x="0" y="0">BONK!</text>
+  </g>
+</svg>

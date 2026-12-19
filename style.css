@@ -1,0 +1,585 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 50% 35%, #232530 0%, #111218 100%);
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#game-shell {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  max-width: 177.78vh;
+  max-height: 56.25vw;
+  background: #F9F4E6;
+  border-radius: 16px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+#game-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+#ui-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.hidden {
+  display: none !important;
+}
+
+#prompt-banner {
+  position: absolute;
+  top: 13%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(17, 17, 22, 0.88);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: #F9F4E6;
+  border: 1.5px solid rgba(255, 255, 255, 0.16);
+  border-radius: 999px;
+  padding: 9px 24px;
+  font-size: clamp(13px, 1.9vw, 18px);
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+  white-space: nowrap;
+}
+
+#dialogue-box {
+  position: absolute;
+  bottom: 4.5%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(86%, 680px);
+  background: rgba(255, 252, 245, 0.94);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  color: #16161d;
+  border: 2.5px solid #16161d;
+  border-radius: 16px;
+  padding: 14px 20px 12px;
+  box-shadow: 0 16px 40px rgba(17, 17, 24, 0.25);
+  pointer-events: auto;
+  cursor: pointer;
+  transition: transform 0.12s ease;
+}
+
+#dialogue-box:active {
+  transform: translateX(-50%) scale(0.99);
+}
+
+#dialogue-speaker {
+  display: inline-block;
+  background: #514E6E;
+  color: #F9F4E6;
+  font-weight: 800;
+  font-size: clamp(11px, 1.4vw, 13px);
+  letter-spacing: 0.8px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+#dialogue-text {
+  font-size: clamp(15px, 2vw, 19px);
+  font-weight: 600;
+  line-height: 1.4;
+  color: #1a1a22;
+}
+
+#dialogue-hint {
+  display: block;
+  text-align: right;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: #7b776d;
+  margin-top: 8px;
+}
+
+#chapter-nav {
+  position: absolute;
+  top: 12px;
+  left: 14px;
+  max-width: calc(100% - 72px);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  pointer-events: auto;
+}
+
+.ch-btn {
+  background: rgba(255, 252, 245, 0.86);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #16161d;
+  border: 2px solid #16161d;
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-family: inherit;
+  font-size: clamp(10px, 1.15vw, 12px);
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
+  transition: transform 0.1s ease, background 0.15s ease;
+}
+
+.ch-btn.active {
+  background: #514E6E;
+  color: #F9F4E6;
+}
+
+.ch-btn:active {
+  transform: scale(0.95);
+}
+
+#mute-btn {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  pointer-events: auto;
+  background: rgba(255, 252, 245, 0.88);
+  backdrop-filter: blur(8px);
+  border: 2px solid #16161d;
+  border-radius: 999px;
+  font-size: 16px;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.1s ease;
+}
+
+#mute-btn:active {
+  transform: scale(0.94);
+}
+
+/* --- Title Screen & Main Menu --- */
+#menu-btn {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 25;
+  pointer-events: auto;
+  background: rgba(249, 244, 230, 0.92);
+  color: #16161d;
+  border: 2.5px solid #111111;
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-weight: 800;
+  font-size: 13px;
+  cursor: pointer;
+  box-shadow: 0 3px 0 #111111;
+  transition: transform 0.1s;
+}
+#menu-btn:active { transform: translateY(2px); box-shadow: 0 1px 0 #111111; }
+#menu-btn.hidden { display: none; }
+
+#main-menu {
+  position: absolute;
+  inset: 0;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 20px 20px;
+  pointer-events: auto;
+}
+#main-menu.hidden { display: none; }
+
+.title-header {
+  text-align: center;
+}
+
+.menu-title {
+  margin: 0;
+  font-size: 38px;
+  line-height: 1;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: #16161d;
+  text-shadow: 0 3px 0 rgba(244, 197, 66, 0.85);
+}
+
+.menu-sub {
+  margin: 4px 0 0;
+  font-size: 13px;
+  font-weight: 800;
+  color: #4e496e;
+}
+
+.title-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.menu-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.menu-primary, .menu-secondary {
+  border: 3px solid #111111;
+  border-radius: 999px;
+  padding: 10px 26px;
+  font-size: 15px;
+  font-weight: 900;
+  cursor: pointer;
+  box-shadow: 0 4px 0 #111111;
+  transition: transform 0.1s;
+}
+.menu-primary:active, .menu-secondary:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #111111;
+}
+.menu-primary { background: #f4c542; color: #111111; }
+.menu-secondary { background: #ffffff; color: #16161d; }
+
+#chapter-select-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin-top: 16px;
+}
+#chapter-select-grid.hidden { display: none; }
+#chapter-select-grid .ch-btn {
+  background: #ffffff;
+  color: #16161d;
+  border: 2px solid #111111;
+  border-radius: 10px;
+  padding: 7px 10px;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+#chapter-select-grid .ch-btn:hover { background: #f4c542; }
+
+/* --- Top Slimmer Dialogue Box --- */
+#dialogue-box {
+  top: 12px !important;
+  bottom: auto !important;
+  width: min(720px, 84%) !important;
+  padding: 9px 18px 7px !important;
+  border-radius: 16px !important;
+  box-shadow: 0 5px 0 #111111 !important;
+}
+#dialogue-speaker {
+  font-size: 10px !important;
+  padding: 2px 10px !important;
+  margin-bottom: 3px !important;
+}
+#dialogue-text {
+  font-size: 15px !important;
+  line-height: 1.3 !important;
+}
+#dialogue-hint {
+  font-size: 10px !important;
+  margin-top: 2px !important;
+}
+
+/* --- Compact Game Menu (Top-Left) --- */
+#game-menu-wrap {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 25;
+  pointer-events: auto;
+}
+#game-menu-wrap.hidden { display: none; }
+
+#menu-btn {
+  position: static;
+  background: rgba(249, 244, 230, 0.94);
+  color: #16161d;
+  border: 2.5px solid #111111;
+  border-radius: 999px;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  font-weight: 900;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 3px 0 #111111;
+}
+#menu-btn:active { transform: translateY(2px); box-shadow: 0 1px 0 #111111; }
+
+#game-menu-dropdown {
+  margin-top: 8px;
+  background: rgba(249, 244, 230, 0.98);
+  border: 2.5px solid #111111;
+  border-radius: 14px;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 150px;
+  box-shadow: 0 6px 0 #111111;
+}
+#game-menu-dropdown.hidden { display: none; }
+#game-menu-dropdown button {
+  background: #ffffff;
+  color: #16161d;
+  border: 2px solid #111111;
+  border-radius: 10px;
+  padding: 7px 12px;
+  font-size: 12px;
+  font-weight: 800;
+  text-align: left;
+  cursor: pointer;
+}
+#game-menu-dropdown button:hover { background: #f4c542; }
+
+/* Clean vertical icon-only dropdown */
+#game-menu-dropdown {
+  min-width: auto !important;
+  width: 38px;
+  padding: 5px 0 !important;
+  align-items: center;
+  border-radius: 999px !important;
+}
+#game-menu-dropdown button,
+#mute-btn {
+  position: static !important;
+  width: 30px !important;
+  height: 30px !important;
+  padding: 0 !important;
+  border-radius: 999px !important;
+  text-align: center !important;
+  font-size: 15px !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* --- 3-Font Comedy Typography System --- */
+.menu-title {
+  font-family: 'Luckiest Guy', cursive !important;
+  color: #f4c542 !important;
+  -webkit-text-stroke: 2.5px #111111;
+  text-shadow: 0 5px 0 #111111 !important;
+  letter-spacing: 3px !important;
+  font-size: 46px !important;
+}
+
+.menu-sub,
+#dialogue-text,
+#dialogue-speaker,
+#dialogue-hint {
+  font-family: 'Comic Neue', 'Comic Sans MS', cursive !important;
+  font-weight: 700 !important;
+}
+
+#prompt-banner,
+.hud-bar-label,
+.hud-bar-text,
+.menu-primary,
+.menu-secondary,
+#chapter-select-grid .ch-btn {
+  font-family: 'Architects Daughter', 'Comic Neue', cursive !important;
+}
+
+/* --- Title Screen Top-Right Settings --- */
+#settings-wrap {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 35;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+#settings-btn {
+  background: rgba(249, 244, 230, 0.94);
+  border: 2.5px solid #111111;
+  border-radius: 999px;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 3px 0 #111111;
+}
+#settings-btn:active { transform: translateY(2px); box-shadow: 0 1px 0 #111111; }
+
+#settings-popover {
+  margin-top: 8px;
+  background: rgba(249, 244, 230, 0.98);
+  border: 3px solid #111111;
+  border-radius: 14px;
+  padding: 10px 12px;
+  min-width: 196px;
+  box-shadow: 0 6px 0 #111111;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+#settings-popover.hidden { display: none; }
+
+.settings-title {
+  font-family: 'Luckiest Guy', cursive;
+  font-size: 14px;
+  letter-spacing: 1px;
+  color: #16161d;
+  text-align: center;
+}
+
+.setting-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  border: 2px solid #111111;
+  border-radius: 10px;
+  padding: 7px 10px;
+  font-family: 'Architects Daughter', cursive;
+  font-size: 13px;
+  font-weight: 700;
+  color: #16161d;
+  cursor: pointer;
+}
+.setting-row:hover { background: #f4c542; }
+.setting-row strong {
+  background: #4e496e;
+  color: #f9f4e6;
+  font-size: 10px;
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
+/* --- Chapter Locks, Achievement Toast & Trophies Modal --- */
+#chapter-select-grid .ch-btn.locked {
+  opacity: 0.48;
+  cursor: not-allowed;
+  background: #e2dfd5;
+}
+#chapter-select-grid .ch-btn.locked:hover { background: #e2dfd5; }
+
+#ach-toast {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 45;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #f4c542;
+  border: 3px solid #111111;
+  border-radius: 14px;
+  padding: 8px 14px;
+  box-shadow: 0 5px 0 #111111;
+  pointer-events: none;
+}
+#ach-toast.hidden { display: none; }
+#ach-toast-icon { font-size: 22px; }
+.ach-toast-label {
+  font-family: 'Architects Daughter', cursive;
+  font-size: 10px;
+  font-weight: 900;
+  color: #4e496e;
+}
+#ach-toast-title {
+  font-family: 'Luckiest Guy', cursive;
+  font-size: 15px;
+  color: #111111;
+}
+
+#trophies-modal {
+  position: absolute;
+  inset: 0;
+  z-index: 40;
+  background: rgba(18, 18, 24, 0.78);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: auto;
+}
+#trophies-modal.hidden { display: none; }
+
+.trophies-card {
+  background: #f9f4e6;
+  border: 3.5px solid #111111;
+  border-radius: 20px;
+  padding: 16px 20px;
+  width: min(560px, 90%);
+  max-height: 82%;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 0 #111111;
+}
+.trophies-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+#trophies-close-btn {
+  background: #ffffff;
+  border: 2px solid #111111;
+  border-radius: 999px;
+  width: 28px;
+  height: 28px;
+  font-weight: 900;
+  cursor: pointer;
+}
+#trophies-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  overflow-y: auto;
+}
+.ach-card {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffffff;
+  border: 2px solid #111111;
+  border-radius: 12px;
+  padding: 8px 10px;
+}
+.ach-card.locked {
+  opacity: 0.5;
+  background: #eae6dc;
+}
+.ach-card-icon { font-size: 22px; }
+.ach-card-title {
+  font-family: 'Luckiest Guy', cursive;
+  font-size: 13px;
+  color: #111111;
+}
+.ach-card-desc {
+  font-family: 'Comic Neue', cursive;
+  font-size: 11px;
+  font-weight: 700;
+  color: #4a4758;
+}

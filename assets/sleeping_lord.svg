@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <defs>
+    <style>
+      .ink { stroke: #111111; stroke-width: 6px; stroke-linecap: round; stroke-linejoin: round; }
+      .ink-thin { stroke: #111111; stroke-width: 3.5px; stroke-linecap: round; stroke-linejoin: round; }
+      .arm { fill: none; stroke: #111111; stroke-width: 9px; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <!-- Floating Zzz -->
+  <text x="225" y="76" font-family="Comic Sans MS, Chalkboard SE, sans-serif" font-weight="900" font-size="26" fill="#F9F4E6" stroke="#111111" stroke-width="2">Z</text>
+  <text x="252" y="50" font-family="Comic Sans MS, Chalkboard SE, sans-serif" font-weight="900" font-size="20" fill="#F9F4E6" stroke="#111111" stroke-width="2">z</text>
+
+  <!-- Walking Cane angled out into the left/center aisle -->
+  <g id="cane">
+    <line x1="94" y1="210" x2="18" y2="306" stroke="#4E2B18" stroke-width="11" stroke-linecap="round" />
+    <line x1="94" y1="210" x2="18" y2="306" stroke="#111111" stroke-width="11" stroke-linecap="round" opacity="0.25" />
+    <line x1="94" y1="210" x2="18" y2="306" stroke="#111111" stroke-width="4" stroke-linecap="round" />
+    <!-- Brass knob -->
+    <circle cx="96" cy="208" r="11" fill="#F4C542" class="ink-thin" />
+  </g>
+
+  <!-- Plump Sleeping Lord (Back / 3/4-Back View, slumped) -->
+  <g id="sleeping_lord_body">
+    <!-- Left arm resting on cane -->
+    <path d="M 118 202 Q 102 206 96 208" class="arm" />
+    <circle cx="96" cy="208" r="7" fill="#F9CEAA" class="ink-thin" />
+
+    <!-- Wide Navy/Teal Coat Torso -->
+    <path d="M 102 184 Q 186 168 258 188 L 274 316 L 88 316 Z" fill="#2A4B5E" class="ink" />
+    <path d="M 192 178 Q 228 180 258 188 L 274 316 L 192 316 Z" fill="#1D3645" />
+    <path d="M 102 184 Q 186 168 258 188 L 274 316 L 88 316 Z" fill="none" class="ink" />
+
+    <!-- Slumped Crooked Powdered Wig (Back View) -->
+    <g transform="rotate(11 182 142)">
+      <path d="M 130 176 C 114 166, 114 126, 134 110 C 144 86, 220 86, 228 110 C 246 128, 244 166, 226 176 C 210 190, 146 190, 130 176 Z" fill="#EAE6DF" class="ink" />
+      <path d="M 184 92 C 208 94, 222 102, 228 110 C 246 128, 244 166, 226 176 C 214 186, 198 188, 184 186 Z" fill="#CFC9BE" />
+      <path d="M 130 176 C 114 166, 114 126, 134 110 C 144 86, 220 86, 228 110 C 246 128, 244 166, 226 176 C 210 190, 146 190, 130 176 Z" fill="none" class="ink" />
+      <path d="M 144 126 Q 156 118 166 128" fill="none" class="ink-thin" />
+      <path d="M 196 128 Q 208 118 218 126" fill="none" class="ink-thin" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" color="#121318" fill="currentColor">
+  <!-- Ground Shadow -->
+  <ellipse cx="200" cy="368" rx="45" ry="7" fill="currentColor" opacity="0.4" />
+
+  <!-- Legs -->
+  <path d="M 185 280 L 185 362 L 166 362" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 215 280 L 215 362 L 234 362" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Torso (Back View) -->
+  <path d="M 173 185 L 227 185 L 232 282 L 168 282 Z" fill="currentColor" stroke="currentColor" stroke-width="5" stroke-linejoin="round" />
+
+  <!-- Left Arm raised holding camera -->
+  <path d="M 173 192 L 136 155 L 158 115" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Right Arm raised pressing shutter -->
+  <path d="M 227 192 L 264 155 L 242 115" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Old-Style Camera -->
+  <g id="vintage-camera">
+    <rect x="148" y="88" width="104" height="58" rx="5" fill="currentColor" stroke="currentColor" stroke-width="4" />
+    <rect x="148" y="88" width="104" height="14" rx="3" fill="currentColor" stroke="currentColor" stroke-width="4" />
+    <rect x="160" y="74" width="10" height="14" fill="currentColor" stroke="currentColor" stroke-width="3" />
+    <ellipse cx="165" cy="58" rx="22" ry="18" fill="currentColor" stroke="currentColor" stroke-width="4" />
+    <circle cx="165" cy="58" r="7" fill="currentColor" stroke="currentColor" stroke-width="2.5" />
+    <rect x="230" y="81" width="10" height="7" fill="currentColor" stroke="currentColor" stroke-width="3" />
+    <rect x="193" y="92" width="14" height="8" fill="currentColor" stroke="currentColor" stroke-width="2" />
+  </g>
+
+  <!-- Bald Head (Back View) -->
+  <circle cx="200" cy="142" r="44" fill="currentColor" stroke="currentColor" stroke-width="5" />
+
+  <!-- Hands gripping sides of camera -->
+  <circle cx="155" cy="115" r="7" fill="currentColor" stroke="currentColor" stroke-width="4" />
+  <circle cx="245" cy="115" r="7" fill="currentColor" stroke="currentColor" stroke-width="4" />
+
+  <!-- Flash Burst Lines & Sound Effect (hidden; animated on actual snap in chapter3.js) -->
+  <g display="none">
+    <g stroke="#F4C542" stroke-width="4" stroke-linecap="round">
+      <line x1="132" y1="45" x2="112" y2="32" />
+      <line x1="150" y1="30" x2="142" y2="12" />
+      <line x1="180" y1="30" x2="190" y2="12" />
+      <line x1="125" y1="65" x2="105" y2="68" />
+    </g>
+    <text x="255" y="72" font-family="'Comic Sans MS', 'Chalkboard SE', sans-serif" font-size="24" font-weight="bold" fill="#F4C542" stroke="#111111" stroke-width="1.5" transform="rotate(-10 255 72)">*CLICK*</text>
+  </g>
+</svg>

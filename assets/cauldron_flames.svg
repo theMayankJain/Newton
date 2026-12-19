@@ -1,0 +1,11 @@
+﻿<svg viewBox="0 0 864 1184" width="864" height="1184" xmlns="http://www.w3.org/2000/svg">
+<!-- Fire Flames Under Cauldron -->
+  <g stroke="#111111" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Outer Orange/Red Flames -->
+    <path d="M 305 1018 C 285 985, 310 950, 325 935 C 328 960, 342 965, 348 945 C 362 910, 385 905, 392 940 C 405 915, 430 895, 442 935 C 455 910, 480 915, 488 945 C 502 925, 525 935, 522 965 C 542 955, 565 980, 548 1018 Z" fill="#E85A34" />
+    <!-- Inner Yellow Flames -->
+    <path d="M 340 1015 C 335 990, 355 975, 365 965 C 370 982, 382 982, 390 960 C 405 940, 425 945, 430 970 C 445 950, 468 955, 472 975 C 488 965, 510 980, 505 1015 Z" fill="#F6C844" stroke-width="6" />
+  </g>
+
+  
+</svg>

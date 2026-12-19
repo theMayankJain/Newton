@@ -1,0 +1,521 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864 1184" width="864" height="1184">
+  <defs>
+    <style>
+      .ink {
+        stroke: #111111;
+        stroke-width: 8px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .ink-thick {
+        stroke: #111111;
+        stroke-width: 9px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .ink-med {
+        stroke: #111111;
+        stroke-width: 7px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .doodle {
+        stroke: #2B2118;
+        stroke-width: 4.5px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        fill: none;
+      }
+      .doodle-thin {
+        stroke: #2B2118;
+        stroke-width: 3.5px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        fill: none;
+      }
+    </style>
+  </defs>
+
+  <!-- ========================================================================= -->
+  <!-- LAYER 1: CLEAN 17TH-CENTURY NEWTON NOTEBOOKS (LOW 3/4 SIDE-SCROLLER VIEW) -->
+  <!-- ========================================================================= -->
+  <g id="notebooks-clean">
+
+    <!-- 1. BACK-LEFT PARCHMENT SHEET (Strongly foreshortened flat on floor) -->
+    <g id="parchment-back-left">
+      <path class="ink" fill="#EFE0B2" d="M 54 662 L 246 624 L 334 664 L 132 706 C 102 692 78 676 54 662 Z" />
+      <!-- Cel-shade under base tome -->
+      <path fill="#D5C18A" d="M 148 644 L 246 624 L 334 664 L 210 690 Z" />
+      <path class="ink" fill="none" d="M 54 662 L 246 624 L 334 664 L 132 706 C 102 692 78 676 54 662 Z" />
+      <!-- Foreshortened orbit ellipse doodle -->
+      <ellipse class="doodle-thin" cx="156" cy="666" rx="48" ry="14" transform="rotate(-8 156 666)" />
+      <circle fill="#2B2118" cx="138" cy="668" r="4" />
+      <path class="doodle-thin" d="M 102 654 Q 122 649 142 653 T 182 650" />
+      <!-- Curled up left corner -->
+      <path class="ink-med" fill="#DAC68E" d="M 54 662 C 62 644 78 642 94 654 L 78 676 Z" />
+    </g>
+
+    <!-- 2. BACK-RIGHT PARCHMENT SHEET (Strongly foreshortened flat on floor) -->
+    <g id="parchment-back-right">
+      <path class="ink" fill="#F2E4B8" d="M 536 626 L 738 608 L 812 656 L 604 678 Z" />
+      <path fill="#D8C58E" d="M 536 626 L 658 615 L 712 666 L 604 678 Z" />
+      <path class="ink" fill="none" d="M 536 626 L 738 608 L 812 656 L 604 678 Z" />
+      <!-- Foreshortened alchemical triangle-in-circle doodle -->
+      <ellipse class="doodle-thin" cx="704" cy="638" rx="38" ry="12" />
+      <polygon class="doodle-thin" points="704,626 674,645 734,645" />
+      <!-- Quill ink blot (foreshortened ellipse) -->
+      <ellipse fill="#181F29" cx="756" cy="646" rx="14" ry="5" />
+    </g>
+
+    <!-- 3. BASE TOME 1 (LEFT-CENTER HEAVY CHESTNUT LEATHER TOME, LYING FLAT) -->
+    <g id="base-tome-left">
+      <!-- Bottom Leather Board Edge resting on floor -->
+      <path class="ink" fill="#4E220C" d="M 102 686 L 264 734 L 468 696 L 468 710 L 264 750 L 102 700 Z" />
+
+      <!-- Vertical Front-Left Ribbed Leather Spine (Thick 3D vertical wall) -->
+      <path class="ink" fill="#632C11" d="M 102 642 C 92 654 92 678 102 696 L 264 746 C 254 730 254 704 264 690 Z" />
+      <!-- Spine highlight strip -->
+      <path fill="#823D1B" d="M 104 650 L 258 696 L 256 710 L 102 664 Z" />
+      <path class="ink" fill="none" d="M 102 642 C 92 654 92 678 102 696 L 264 746 C 254 730 254 704 264 690 Z" />
+      <!-- Raised vertical spine bands -->
+      <path class="ink-med" fill="none" d="M 136 652 C 128 666 128 688 136 706" />
+      <path class="ink-med" fill="none" d="M 178 665 C 170 679 170 701 178 719" />
+      <path class="ink-med" fill="none" d="M 220 677 C 212 691 212 713 220 731" />
+
+      <!-- Vertical Front-Right Cream Page Block (Thick 3D side wall of pages) -->
+      <path class="ink" fill="#EAD9A8" d="M 264 690 L 466 652 L 462 700 L 264 740 Z" />
+      <path fill="#D4C08A" d="M 264 718 L 464 678 L 462 700 L 264 740 Z" />
+      <path class="ink" fill="none" d="M 264 690 L 466 652 L 462 700 L 264 740 Z" />
+      <!-- Horizontal page striations along thick vertical edge -->
+      <line class="doodle-thin" x1="266" y1="704" x2="464" y2="666" />
+      <line class="doodle-thin" x1="266" y1="716" x2="464" y2="678" />
+      <line class="doodle-thin" x1="266" y1="728" x2="462" y2="690" />
+
+      <!-- Strongly Foreshortened Top Leather Cover Plane -->
+      <path class="ink" fill="#853F1B" d="M 102 642 L 304 606 L 470 652 L 264 690 Z" />
+      <!-- Cel-shaded cast shadow from upper books -->
+      <path fill="#5E2A0F" d="M 218 622 L 304 606 L 470 652 L 312 681 Z" />
+      <path class="ink" fill="none" d="M 102 642 L 304 606 L 470 652 L 264 690 Z" />
+
+      <!-- Foreshortened Brass Corner Protectors -->
+      <polygon class="ink-med" fill="#E8AC38" points="264,690 232,681 266,674 296,684" />
+      <polygon class="ink-med" fill="#E8AC38" points="470,652 440,644 438,658" />
+
+      <!-- Red Bookmark Ribbon spilling out of front page block onto floor -->
+      <path class="ink-med" fill="#C82828" d="M 332 702 C 330 726 312 746 286 756 L 316 762 C 340 750 352 728 354 698 Z" />
+    </g>
+
+    <!-- 4. BASE TOME 2 (RIGHT-CENTER OXBLOOD LEATHER TOME, LYING FLAT) -->
+    <g id="base-tome-right">
+      <!-- Bottom Leather Board resting on floor -->
+      <path class="ink" fill="#471010" d="M 432 698 L 622 744 L 788 696 L 788 710 L 622 760 L 432 712 Z" />
+
+      <!-- Vertical Front-Left Cream Page Block (Thick 3D page edge) -->
+      <path class="ink" fill="#EFE0B4" d="M 436 654 L 622 698 L 622 748 L 436 702 Z" />
+      <path fill="#D6C28E" d="M 436 680 L 622 724 L 622 748 L 436 702 Z" />
+      <path class="ink" fill="none" d="M 436 654 L 622 698 L 622 748 L 436 702 Z" />
+      <!-- Horizontal page riffle lines -->
+      <line class="doodle-thin" x1="438" y1="668" x2="620" y2="712" />
+      <line class="doodle-thin" x1="438" y1="680" x2="620" y2="724" />
+      <line class="doodle-thin" x1="438" y1="692" x2="620" y2="736" />
+
+      <!-- Vertical Front-Right Oxblood Ribbed Spine -->
+      <path class="ink" fill="#591515" d="M 622 698 L 788 650 C 798 664 798 688 788 704 L 622 752 C 632 736 632 712 622 698 Z" />
+      <path class="ink-med" fill="none" d="M 664 686 C 672 700 672 722 664 738" />
+      <path class="ink-med" fill="none" d="M 712 672 C 720 686 720 708 712 724" />
+      <path class="ink-med" fill="none" d="M 754 660 C 762 674 762 696 754 712" />
+
+      <!-- Strongly Foreshortened Top Oxblood Cover Plane -->
+      <path class="ink" fill="#7D2222" d="M 432 652 L 598 608 L 788 650 L 622 698 Z" />
+      <!-- Shadow from upper books -->
+      <path fill="#541313" d="M 432 652 L 598 608 L 692 629 L 534 676 Z" />
+      <path class="ink" fill="none" d="M 432 652 L 598 608 L 788 650 L 622 698 Z" />
+
+      <!-- Foreshortened Brass Corner Protectors -->
+      <polygon class="ink-med" fill="#E8AC38" points="432,652 464,644 462,659" />
+      <polygon class="ink-med" fill="#E8AC38" points="622,698 592,690 622,682 650,690" />
+
+      <!-- Unbuckled Leather Clasp Strap resting flat on the floor in front -->
+      <path class="ink-med" fill="#4F1414" d="M 526 676 L 524 732 C 524 748 548 756 566 750 L 558 734 L 548 682 Z" />
+      <polygon class="ink-med" fill="#E8AC38" points="534,738 568,734 576,750 540,754" />
+    </g>
+
+    <!-- 5. MID-STACK CLOSED TOME 3 (SADDLE-TAN NOTEBOOK STACKED AT AN ANGLE) -->
+    <g id="mid-stack-tome">
+      <!-- Protruding loose parchment slip sticking out of front page edge -->
+      <polygon class="ink-med" fill="#FAF0CE" points="472,626 534,638 552,656 488,644" />
+
+      <!-- Vertical Front-Left Ribbed Spine (Saddle-Tan) -->
+      <path class="ink" fill="#783F14" d="M 224 584 C 214 598 216 620 226 634 L 444 654 C 434 640 434 616 444 602 Z" />
+      <path fill="#96511C" d="M 224 592 L 438 610 L 438 622 L 222 604 Z" />
+      <path class="ink" fill="none" d="M 224 584 C 214 598 216 620 226 634 L 444 654 C 434 640 434 616 444 602 Z" />
+      <!-- Vertical Spine Ribs -->
+      <path class="ink-med" fill="none" d="M 268 588 C 260 602 260 622 268 637" />
+      <path class="ink-med" fill="none" d="M 326 593 C 318 607 318 627 326 642" />
+      <path class="ink-med" fill="none" d="M 386 598 C 378 612 378 632 386 647" />
+
+      <!-- Vertical Front-Right Cream Page Block -->
+      <path class="ink" fill="#EDE0B3" d="M 444 602 L 628 572 L 626 616 L 444 648 Z" />
+      <path fill="#D4C18C" d="M 444 626 L 626 594 L 626 616 L 444 648 Z" />
+      <path class="ink" fill="none" d="M 444 602 L 628 572 L 626 616 L 444 648 Z" />
+      <line class="doodle-thin" x1="446" y1="616" x2="626" y2="586" />
+      <line class="doodle-thin" x1="446" y1="630" x2="624" y2="600" />
+
+      <!-- Strongly Foreshortened Top Saddle-Tan Cover Plane -->
+      <path class="ink" fill="#A35C24" d="M 224 584 L 412 554 L 632 572 L 444 602 Z" />
+      <path fill="#783F14" d="M 264 578 L 412 554 L 604 570 L 444 596 Z" />
+      <path class="ink" fill="none" d="M 224 584 L 412 554 L 632 572 L 444 602 Z" />
+
+      <!-- Brass Clasps bridging front page block -->
+      <rect class="ink-med" fill="#E8AC38" x="492" y="592" width="18" height="44" rx="4" />
+      <rect class="ink-med" fill="#E8AC38" x="568" y="580" width="18" height="44" rx="4" />
+    </g>
+
+    <!-- 6. UPPER OPEN JOURNAL A (PERCHED ON TOP OF PILE, LOW 3/4 GULL-WING VIEW) -->
+    <g id="open-journal-upper">
+      <!-- Bottom Leather Cover Lip visible at front base -->
+      <path class="ink-thick" fill="#4D2410" d="M 192 556 L 424 568 L 656 548 L 648 566 L 424 586 L 200 574 Z" />
+
+      <!-- Thick Vertical Front Page Fan (Left & Right gull-wing thickness) -->
+      <path class="ink" fill="#DFCC95" d="M 198 526 C 272 510 356 516 424 544 L 424 572 C 356 546 272 542 198 558 Z" />
+      <path class="ink" fill="#DFCC95" d="M 424 544 C 492 514 576 504 650 518 L 650 550 C 576 536 492 546 424 572 Z" />
+      <!-- Riffled page edge lines along front vertical thickness -->
+      <path class="doodle-thin" d="M 202 538 C 274 522 356 528 424 556" />
+      <path class="doodle-thin" d="M 202 548 C 274 532 356 538 424 564" />
+      <path class="doodle-thin" d="M 424 556 C 492 526 574 516 646 530" />
+      <path class="doodle-thin" d="M 424 564 C 492 534 574 524 646 540" />
+
+      <!-- Left Arched Open Page (Strongly Foreshortened Vertically: dy ~ 65px) -->
+      <path class="ink" fill="#FAF0CE" d="M 198 526 C 272 510 356 516 424 544 L 428 482 C 364 456 286 452 220 466 Z" />
+      <!-- Center Gutter Shadow (Left Side) -->
+      <path fill="#E3D19D" d="M 388 532 C 402 535 414 539 424 544 L 428 482 C 416 477 404 473 392 470 Z" />
+
+      <!-- Right Arched Open Page (Strongly Foreshortened Vertically: dy ~ 65px) -->
+      <path class="ink" fill="#FAF0CE" d="M 424 544 C 492 514 576 504 650 518 L 622 458 C 556 446 486 454 428 482 Z" />
+      <!-- Center Gutter Shadow (Right Side) -->
+      <path fill="#DEC992" d="M 424 544 C 436 538 450 532 464 528 L 466 468 C 452 471 440 476 428 482 Z" />
+
+      <!-- Re-stroke open pages and center spine crease -->
+      <path class="ink" fill="none" d="M 198 526 C 272 510 356 516 424 544 L 428 482 C 364 456 286 452 220 466 Z" />
+      <path class="ink" fill="none" d="M 424 544 C 492 514 576 504 650 518 L 622 458 C 556 446 486 454 428 482 Z" />
+      <line class="ink" x1="428" y1="482" x2="424" y2="544" />
+
+      <!-- LEFT PAGE FORESHORTENED DOODLES: NEWTON'S PRISM & REFRACTION -->
+      <g>
+        <!-- Incoming light beam -->
+        <line class="doodle" x1="226" y1="496" x2="278" y2="490" />
+        <!-- Foreshortened Glass Prism Triangle -->
+        <polygon class="doodle" fill="#B5E8F2" points="296,472 268,504 328,502" />
+        <!-- Diverging Spectrum Rays -->
+        <line class="doodle" x1="312" y1="484" x2="378" y2="474" />
+        <line class="doodle-thin" x1="316" y1="489" x2="380" y2="486" />
+        <line class="doodle" x1="320" y1="495" x2="378" y2="498" />
+        <!-- Foreshortened scrawl lines -->
+        <path class="doodle-thin" d="M 244 512 Q 268 507 292 511 T 342 512 T 384 516" />
+      </g>
+
+      <!-- Foreshortened Quill Ink Stain on Upper Left Page -->
+      <ellipse fill="#181F29" cx="234" cy="512" rx="16" ry="6" transform="rotate(-6 234 512)" />
+      <ellipse fill="#181F29" cx="256" cy="516" rx="5" ry="2" />
+
+      <!-- RIGHT PAGE FORESHORTENED DOODLES: NEWTON'S RINGS (Squashed Ellipses) -->
+      <g>
+        <ellipse class="doodle" cx="534" cy="484" rx="46" ry="15" transform="rotate(-4 534 484)" />
+        <ellipse class="doodle-thin" cx="534" cy="484" rx="30" ry="10" transform="rotate(-4 534 484)" />
+        <ellipse class="doodle-thin" cx="534" cy="484" rx="14" ry="5" transform="rotate(-4 534 484)" />
+        <line class="doodle-thin" x1="478" y1="488" x2="590" y2="480" />
+        <path class="doodle-thin" d="M 476 508 Q 504 503 532 507 T 588 504" />
+      </g>
+    </g>
+
+    <!-- 7. FOREGROUND HERO OPEN JOURNAL B (SPRAWLED AT FRONT OF PILE, LOW 3/4 VIEW) -->
+    <g id="open-journal-hero">
+      <!-- Red Bookmark Ribbon snaking out from center spine across foreground floor -->
+      <path class="ink-med" fill="#C82828" d="M 426 786 C 422 814 396 836 372 852 L 414 856 L 424 868 C 442 846 452 816 452 786 Z" />
+
+      <!-- Heavy Saddle-Brown Leather Cover Board & Spine Hub at Bottom Front -->
+      <path class="ink-thick" fill="#7D3518" d="M 124 752 L 404 776 C 418 792 446 792 460 776 L 738 746 L 726 774 L 462 802 C 444 816 418 816 402 802 L 136 780 Z" />
+
+      <!-- Brass Corner Brackets on Front Leather Cover Edges -->
+      <polygon class="ink-med" fill="#E8AC38" points="124,752 166,756 168,782 136,780" />
+      <polygon class="ink-med" fill="#E8AC38" points="738,746 696,751 694,777 726,774" />
+
+      <!-- Thick Vertical Front Page Block (Left Gull-Wing Fan of Pages) -->
+      <path class="ink" fill="#DFC990" d="M 136 712 C 228 692 332 702 432 742 L 432 784 C 332 744 228 734 136 756 Z" />
+      <!-- Cel-shading on lower half of left page block -->
+      <path fill="#C7B077" d="M 136 736 C 228 716 332 726 432 766 L 432 784 C 332 744 228 734 136 756 Z" />
+      <path class="ink" fill="none" d="M 136 712 C 228 692 332 702 432 742 L 432 784 C 332 744 228 734 136 756 Z" />
+
+      <!-- Thick Vertical Front Page Block (Right Gull-Wing Fan of Pages) -->
+      <path class="ink" fill="#DFC990" d="M 432 742 C 532 700 636 688 726 706 L 726 750 C 636 732 532 744 432 784 Z" />
+      <!-- Cel-shading on lower half of right page block -->
+      <path fill="#C7B077" d="M 432 766 C 532 724 636 712 726 730 L 726 750 C 636 732 532 744 432 784 Z" />
+      <path class="ink" fill="none" d="M 432 742 C 532 700 636 688 726 706 L 726 750 C 636 732 532 744 432 784 Z" />
+
+      <!-- Riffled page-layer striations across thick vertical front edges -->
+      <path class="doodle-thin" d="M 140 726 C 230 706 332 716 432 756" />
+      <path class="doodle-thin" d="M 140 740 C 230 720 332 730 432 770" />
+      <path class="doodle-thin" d="M 432 756 C 532 714 634 702 722 720" />
+      <path class="doodle-thin" d="M 432 770 C 532 728 634 716 722 734" />
+
+      <!-- Left Arched Open Page Surface (Strongly Foreshortened Vertically: dy ~ 82px) -->
+      <path class="ink" fill="#FBF2D4" d="M 136 712 C 228 692 332 702 432 742 L 432 658 C 344 624 252 616 172 634 Z" />
+      <!-- Left Page Gutter Crease Shadow -->
+      <path fill="#E3D09B" d="M 384 724 C 402 730 418 736 432 742 L 432 658 C 418 652 402 647 388 643 Z" />
+
+      <!-- Right Arched Open Page Surface (Strongly Foreshortened Vertically: dy ~ 82px) -->
+      <path class="ink" fill="#FBF2D4" d="M 432 742 C 532 700 636 688 726 706 L 688 626 C 608 610 516 620 432 658 Z" />
+      <!-- Right Page Gutter Crease Shadow -->
+      <path fill="#DEC992" d="M 432 742 C 448 735 464 729 480 724 L 476 641 C 460 646 446 651 432 658 Z" />
+
+      <!-- Dog-eared corner on top-right of right page -->
+      <polygon class="ink-med" fill="#E3D09B" points="654,621 698,648 688,626" />
+
+      <!-- Re-stroke open pages and center spine line -->
+      <path class="ink" fill="none" d="M 136 712 C 228 692 332 702 432 742 L 432 658 C 344 624 252 616 172 634 Z" />
+      <path class="ink" fill="none" d="M 432 742 C 532 700 636 688 726 706 L 688 626 C 608 610 516 620 432 658 Z" />
+      <line class="ink" x1="432" y1="658" x2="432" y2="784" />
+
+      <!-- LEFT PAGE FORESHORTENED DOODLES: NEWTON'S ORBITAL CANNONBALL & GLOBE -->
+      <g>
+        <!-- Foreshortened Earth Globe -->
+        <ellipse class="doodle" cx="272" cy="668" rx="44" ry="16" />
+        <!-- Tiny Mountain at top of globe -->
+        <polygon class="doodle-thin" fill="#E5D3A1" points="264,652 272,641 280,652" />
+        <!-- Foreshortened Elliptical Orbital Trajectory -->
+        <ellipse class="doodle" cx="264" cy="672" rx="82" ry="28" />
+        <ellipse class="doodle-thin" cx="272" cy="668" rx="60" ry="22" stroke-dasharray="6 5" />
+        <!-- Foreshortened Equator & Meridian -->
+        <path class="doodle-thin" d="M 228 668 Q 272 676 316 668" />
+        <path class="doodle-thin" d="M 272 652 Q 282 668 272 684" />
+        <!-- Handwritten scrawl along top & bottom margins -->
+        <path class="doodle-thin" d="M 192 638 Q 222 632 252 636 T 314 636 T 372 642" />
+      </g>
+
+      <!-- Foreshortened Quill Ink Stain on Left Page -->
+      <ellipse fill="#181F29" cx="182" cy="686" rx="20" ry="7" transform="rotate(-10 182 686)" />
+      <ellipse fill="#181F29" cx="208" cy="692" rx="6" ry="2.5" />
+
+      <!-- RIGHT PAGE FORESHORTENED DOODLES: KEPLER EQUAL-AREA ORBIT SECTORS -->
+      <g>
+        <!-- Strongly Foreshortened Planetary Orbit Ellipse -->
+        <ellipse class="doodle" cx="586" cy="656" rx="76" ry="24" transform="rotate(-5 586 656)" />
+        <!-- Sun at focus -->
+        <ellipse fill="#2B2118" cx="542" cy="660" rx="6" ry="3" />
+        <!-- Equal-area sector lines -->
+        <line class="doodle-thin" x1="542" y1="660" x2="644" y2="638" />
+        <line class="doodle-thin" x1="542" y1="660" x2="658" y2="658" />
+        <line class="doodle-thin" x1="542" y1="660" x2="512" y2="648" />
+        <line class="doodle-thin" x1="542" y1="660" x2="518" y2="672" />
+        <!-- Foreshortened geometry triangle & notes -->
+        <polygon class="doodle-thin" points="546,688 602,678 584,702" />
+        <path class="doodle-thin" d="M 498 634 Q 528 628 558 632 T 618 628" />
+      </g>
+
+      <!-- Large Foreshortened Quill Ink Splatter on Right Page Front Corner -->
+      <path fill="#181F29" d="M 636 680 C 654 676 678 680 676 688 C 674 696 690 698 678 702 C 664 706 644 700 630 702 C 614 704 606 696 616 690 C 626 684 620 684 636 680 Z" />
+      <ellipse fill="#181F29" cx="694" cy="692" rx="6" ry="2.5" />
+      <ellipse fill="#181F29" cx="604" cy="686" rx="5" ry="2" />
+    </g>
+
+    <!-- 8. FOREGROUND-LEFT PARCHMENT SHEET (Strongly foreshortened flat on floor) -->
+    <g id="parchment-front-left">
+      <path class="ink" fill="#F4E6B8" d="M 64 812 L 268 776 L 354 824 L 142 864 C 114 846 92 830 64 812 Z" />
+      <path fill="#DEC992" d="M 192 790 L 268 776 L 354 824 L 272 840 Z" />
+      <path class="ink" fill="none" d="M 64 812 L 268 776 L 354 824 L 142 864 C 114 846 92 830 64 812 Z" />
+
+      <!-- Foreshortened Pythagorean Geometry Proof Doodle -->
+      <polygon class="doodle" points="164,824 222,814 182,798" />
+      <polygon class="doodle-thin" points="164,824 222,814 238,834 180,844" />
+      <polygon class="doodle-thin" points="164,824 182,798 148,790 130,816" />
+      <path class="doodle-thin" d="M 102 828 Q 124 822 146 828 T 188 832" />
+
+      <!-- Foreshortened Quill Ink Stain -->
+      <path fill="#1B222C" d="M 252 806 C 268 802 288 806 286 814 C 284 822 262 826 246 822 C 232 818 236 810 252 806 Z" />
+      <ellipse fill="#1B222C" cx="298" cy="816" rx="5" ry="2" />
+
+      <!-- Upward-curled foreground corner -->
+      <path class="ink-med" fill="#DEC88E" d="M 114 846 C 128 826 148 824 174 858 L 142 864 Z" />
+    </g>
+
+    <!-- 9. FOREGROUND-RIGHT PARCHMENT SHEET (Strongly foreshortened flat on floor) -->
+    <g id="parchment-front-right">
+      <path class="ink" fill="#F5E7BC" d="M 516 814 L 718 774 L 806 822 L 598 864 Z" />
+      <path fill="#DEC992" d="M 516 814 L 614 795 L 686 846 L 598 864 Z" />
+      <path class="ink" fill="none" d="M 516 814 L 718 774 L 806 822 L 598 864 Z" />
+
+      <!-- Foreshortened Calculus / Fluxions Curve Graph -->
+      <line class="doodle" x1="584" y1="832" x2="726" y2="806" />
+      <line class="doodle" x1="612" y1="842" x2="572" y2="796" />
+      <path class="doodle" d="M 594 824 C 632 816 648 792 704 790" />
+      <line class="doodle-thin" x1="636" y1="822" x2="626" y2="808" />
+      <line class="doodle-thin" x1="664" y1="817" x2="652" y2="798" />
+      <line class="doodle-thin" x1="692" y1="812" x2="678" y2="792" />
+      <path class="doodle-thin" d="M 616 844 Q 644 838 672 840 T 728 832" />
+
+      <!-- Curled right edge corner -->
+      <path class="ink-med" fill="#DEC88E" d="M 762 831 C 768 808 784 804 806 822 Z" />
+    </g>
+
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- LAYER 2: DRIPPING BRIGHT-GREEN ALCHEMICAL SLUDGE SPLATTER (LOW 3/4 VIEW)  -->
+  <!-- ========================================================================= -->
+  <g id="sludge-splatter">
+
+    <!-- 1. UPPER OPEN JOURNAL SLUDGE PUDDLE (Foreshortened surface + vertical front drips) -->
+    <g id="sludge-puddle-upper">
+      <path class="ink" fill="#63C74D" d="
+        M 356 502
+        C 374 490 416 496 444 490
+        C 478 482 528 484 552 496
+        C 576 508 594 516 572 526
+        C 554 534 548 532 542 536
+        C 538 540 542 586 526 586
+        C 510 586 514 542 498 544
+        C 482 546 486 612 468 612
+        C 450 612 454 550 436 550
+        C 418 550 420 584 404 584
+        C 388 584 392 538 374 532
+        C 350 524 338 514 356 502 Z" />
+
+      <!-- Cel-Shaded Underside Depth on Vertical Drips (#459E31) -->
+      <path fill="#459E31" d="
+        M 572 526 C 554 534 548 532 542 536 C 538 540 542 586 526 586 C 510 586 514 542 498 544
+        C 482 546 486 612 468 612 C 450 612 454 550 436 550 C 418 550 420 584 404 584 C 388 584 392 538 374 532
+        C 396 526 420 536 444 536 C 460 536 456 594 468 594 C 478 594 474 532 500 530 C 520 528 516 568 526 568
+        C 536 568 532 524 554 520 Z" />
+
+      <!-- Foreshortened Glossy Surface Highlights (#A8F092) -->
+      <path fill="#A8F092" d="M 448 498 C 478 492 516 494 536 502 C 510 500 476 500 448 498 Z" />
+      <ellipse fill="#A8F092" cx="394" cy="512" rx="18" ry="5" />
+
+      <!-- Re-stroke Outline -->
+      <path class="ink" fill="none" d="
+        M 356 502
+        C 374 490 416 496 444 490
+        C 478 482 528 484 552 496
+        C 576 508 594 516 572 526
+        C 554 534 548 532 542 536
+        C 538 540 542 586 526 586
+        C 510 586 514 542 498 544
+        C 482 546 486 612 468 612
+        C 450 612 454 550 436 550
+        C 418 550 420 584 404 584
+        C 388 584 392 538 374 532
+        C 350 524 338 514 356 502 Z" />
+
+      <!-- 3D Dome Bubble on Upper Puddle -->
+      <path class="ink-med" fill="#63C74D" d="M 468 514 C 468 494 502 494 502 514 C 502 520 468 520 468 514 Z" />
+      <ellipse fill="#A8F092" cx="480" cy="505" rx="5" ry="3" />
+    </g>
+
+    <!-- 2. HERO FOREGROUND JOURNAL SLUDGE PUDDLE & WATERFALL DRIPS OVER FRONT CURB -->
+    <g id="sludge-puddle-hero">
+      <path class="ink-thick" fill="#63C74D" d="
+        M 284 682
+        C 312 664 368 676 412 668
+        C 458 658 522 658 564 672
+        C 604 686 628 698 596 712
+        C 572 722 562 720 554 726
+        C 546 732 552 802 532 802
+        C 512 802 516 734 496 738
+        C 476 742 482 844 456 844
+        C 430 844 436 746 414 744
+        C 392 742 396 816 374 816
+        C 352 816 356 732 334 726
+        C 312 720 314 772 296 772
+        C 278 772 284 716 266 708
+        C 244 698 256 698 284 682 Z" />
+
+      <!-- Cel-Shaded Underside Depth along Front Curb & Hanging Drips (#459E31) -->
+      <path fill="#459E31" d="
+        M 596 712
+        C 572 722 562 720 554 726
+        C 546 732 552 802 532 802
+        C 512 802 516 734 496 738
+        C 476 742 482 844 456 844
+        C 430 844 436 746 414 744
+        C 392 742 396 816 374 816
+        C 352 816 356 732 334 726
+        C 312 720 314 772 296 772
+        C 278 772 284 716 266 708
+        C 296 702 310 708 342 712
+        C 366 716 360 792 374 792
+        C 386 792 382 724 414 726
+        C 446 728 440 818 456 818
+        C 472 818 466 724 498 720
+        C 524 716 520 778 532 778
+        C 542 778 538 716 564 708 Z" />
+
+      <!-- Foreshortened Glossy Specular Highlights (#A8F092) -->
+      <path fill="#A8F092" d="M 422 678 C 464 668 518 670 548 682 C 512 678 462 678 422 678 Z" />
+      <ellipse fill="#A8F092" cx="338" cy="692" rx="26" ry="6" />
+      <ellipse fill="#A8F092" cx="556" cy="698" rx="18" ry="5" />
+
+      <!-- Re-stroke Main Hero Puddle Outline -->
+      <path class="ink-thick" fill="none" d="
+        M 284 682
+        C 312 664 368 676 412 668
+        C 458 658 522 658 564 672
+        C 604 686 628 698 596 712
+        C 572 722 562 720 554 726
+        C 546 732 552 802 532 802
+        C 512 802 516 734 496 738
+        C 476 742 482 844 456 844
+        C 430 844 436 746 414 744
+        C 392 742 396 816 374 816
+        C 352 816 356 732 334 726
+        C 312 720 314 772 296 772
+        C 278 772 284 716 266 708
+        C 244 698 256 698 284 682 Z" />
+
+      <!-- Hemispheric Alchemical Bubbles Popping out of Foreshortened Puddle -->
+      <path class="ink" fill="#63C74D" d="M 434 706 C 434 676 482 676 482 706 C 482 716 434 716 434 706 Z" />
+      <ellipse fill="#A8F092" cx="450" cy="692" rx="7" ry="4" transform="rotate(-15 450 692)" />
+
+      <path class="ink-med" fill="#63C74D" d="M 368 708 C 368 688 400 688 400 708 C 400 715 368 715 368 708 Z" />
+      <ellipse fill="#A8F092" cx="379" cy="698" rx="4.5" ry="2.5" />
+    </g>
+
+    <!-- 3. LEFT BASE TOME SLUDGE PUDDLE & VERTICAL SIDE-WALL DRIP -->
+    <g id="sludge-puddle-left-tome">
+      <path class="ink" fill="#63C74D" d="
+        M 142 646
+        C 164 636 212 638 232 648
+        C 252 658 242 668 222 674
+        C 208 678 212 738 194 738
+        C 176 738 182 680 166 674
+        C 146 666 124 654 142 646 Z" />
+      <path fill="#459E31" d="M 146 664 C 166 664 184 670 186 720 C 188 732 198 732 202 716 C 206 686 210 672 222 674 C 208 678 212 738 194 738 C 176 738 182 680 166 674 Z" />
+      <ellipse fill="#A8F092" cx="186" cy="652" rx="18" ry="4.5" />
+      <path class="ink" fill="none" d="
+        M 142 646
+        C 164 636 212 638 232 648
+        C 252 658 242 668 222 674
+        C 208 678 212 738 194 738
+        C 176 738 182 680 166 674
+        C 146 666 124 654 142 646 Z" />
+    </g>
+
+    <!-- 4. FORESHORTENED SPLATTER PUDDLES & DROPLETS ON PAGES AND FLOOR PARCHMENT -->
+    <g id="sludge-droplets-foreshortened">
+      <!-- Flat foreshortened puddle on Foreground-Right Parchment -->
+      <path class="ink-med" fill="#63C74D" d="M 548 824 C 572 816 614 818 624 828 C 634 838 598 846 572 844 C 546 842 528 830 548 824 Z" />
+      <ellipse fill="#A8F092" cx="582" cy="828" rx="14" ry="3.5" />
+
+      <!-- Flat foreshortened puddle under central hero drip on floor -->
+      <path class="ink-med" fill="#63C74D" d="M 424 862 C 446 856 482 856 492 866 C 502 876 468 882 444 880 C 420 878 406 868 424 862 Z" />
+      <ellipse fill="#A8F092" cx="456" cy="866" rx="12" ry="3" />
+
+      <!-- Foreshortened splatter droplets resting on open pages -->
+      <ellipse class="ink-med" fill="#63C74D" cx="298" cy="516" rx="18" ry="6" />
+      <ellipse class="ink-med" fill="#63C74D" cx="592" cy="494" rx="14" ry="5" />
+      <ellipse class="ink-med" fill="#63C74D" cx="222" cy="662" rx="16" ry="5.5" />
+      <ellipse class="ink-med" fill="#63C74D" cx="642" cy="668" rx="19" ry="6.5" />
+      <ellipse class="ink-med" fill="#63C74D" cx="318" cy="818" rx="15" ry="5" />
+    </g>
+
+  </g>
+</svg>

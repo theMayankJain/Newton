@@ -1,0 +1,64 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 592 432 592" width="432" height="592">
+<defs>
+    <style>
+      .ink {
+        stroke: #111111;
+        stroke-width: 8.5px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .ink-thick {
+        stroke: #111111;
+        stroke-width: 9px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .ink-limb {
+        stroke: #111111;
+        stroke-width: 14px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        fill: none;
+      }
+      .ink-detail {
+        stroke: #111111;
+        stroke-width: 5px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+<g id="prism">
+    <!-- Incoming White Moonlight Beam (Left Side) -->
+    <polygon class="ink" fill="#FFFFFF" points="54,896 144,868 140,896 54,922" />
+
+    <!-- Refracted 4-Color Rainbow Beam Fanning Out Right Side -->
+    <!-- 1. Red Band (#FF595E) -->
+    <polygon class="ink" fill="#FF595E" points="234,846 382,786 382,826 244,866" />
+    <!-- 2. Yellow Band (#FFCA3A) -->
+    <polygon class="ink" fill="#FFCA3A" points="244,866 382,826 382,866 254,886" />
+    <!-- 3. Green Band (#8AC926) -->
+    <polygon class="ink" fill="#8AC926" points="254,886 382,866 382,906 264,906" />
+    <!-- 4. Blue Band (#1982C4) -->
+    <polygon class="ink" fill="#1982C4" points="264,906 382,906 382,948 274,926" />
+
+    <!-- Triangular Glass Prism (3/4 Side Bevel + Front Face #DDF7FF) -->
+    <!-- 3/4 Back Depth Bevel (#A8E6FA) -->
+    <polygon class="ink-thick" fill="#A8E6FA" points="196,756 226,748 312,964 282,986" />
+    <!-- Main Front Equilateral Triangle Face (#DDF7FF) -->
+    <polygon class="ink-thick" fill="#DDF7FF" points="196,756 96,986 282,986" />
+
+    <!-- Internal Refracting Light Wedge Inside Glass -->
+    <polygon fill="#FFFFFF" opacity="0.75" points="142,878 242,852 266,912 136,892" />
+
+    <!-- Crisp White Specular Glass Highlights -->
+    <polygon fill="#FFFFFF" points="188,794 124,944 142,944 198,814" />
+    <polygon fill="#FFFFFF" points="204,832 154,944 164,944 210,844" />
+    <!-- Bottom Glass Cel-Shade Strip -->
+    <polygon fill="#B3ECFF" points="104,966 274,966 280,982 98,982" />
+
+    <!-- Re-stroke Prism Outer & Inner Edges for Bold Cartoon Ink -->
+    <polygon class="ink-thick" fill="none" points="196,756 96,986 282,986" />
+    <polyline class="ink-thick" fill="none" points="196,756 226,748 312,964 282,986" />
+  </g>
+</svg>

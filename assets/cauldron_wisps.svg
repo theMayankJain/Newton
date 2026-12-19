@@ -1,0 +1,17 @@
+﻿<svg viewBox="0 0 864 1184" width="864" height="1184" xmlns="http://www.w3.org/2000/svg">
+<!-- Curvy Cartoon Steam / Fume Wisps -->
+  <g fill="none" stroke="#99968E" stroke-width="6" stroke-linecap="round" opacity="0.75">
+    <path d="M 310 535 Q 285 495 312 455 Q 338 415 310 375" />
+    <path d="M 432 465 Q 458 425 432 385 Q 406 345 432 305" />
+    <path d="M 555 525 Q 580 485 552 445 Q 528 405 555 365" />
+  </g>
+
+  <!-- Comic Sound Effects -->
+  <g transform="translate(175, 435) rotate(-14)" fill="#111111" font-family="'Comic Sans MS', 'Chalkboard SE', 'Marker Felt', sans-serif" font-weight="bold" font-size="44">
+    <text x="0" y="0">BUBBLE!</text>
+  </g>
+  <g transform="translate(555, 345) rotate(12)" fill="#111111" font-family="'Comic Sans MS', 'Chalkboard SE', 'Marker Felt', sans-serif" font-weight="bold" font-size="42">
+    <text x="0" y="0">POP!</text>
+  </g>
+
+</svg>

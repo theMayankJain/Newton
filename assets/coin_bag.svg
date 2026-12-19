@@ -1,0 +1,127 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="432 592 432 592" width="432" height="592">
+<defs>
+    <style>
+      .ink {
+        stroke: #111111;
+        stroke-width: 8.5px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .ink-thick {
+        stroke: #111111;
+        stroke-width: 9px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .ink-limb {
+        stroke: #111111;
+        stroke-width: 14px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        fill: none;
+      }
+      .ink-detail {
+        stroke: #111111;
+        stroke-width: 5px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+<g id="coin-bag">
+    <!-- Flared Burlap Bag Back Collar (Behind Spilling Coins) -->
+    <path class="ink-thick" fill="#9E7F58" d="
+      M 578 784
+      C 552 742, 578 706, 612 722
+      C 632 698, 668 698, 686 722
+      C 720 706, 746 742, 718 784 Z" />
+
+    <!-- Shiny Silver Coins (#DCE4E8) Overflowing & Spilling Out the Top -->
+    <g id="spilling-coins">
+      <!-- Loose Floating/Bouncing Silver Coins Above Bag -->
+      <ellipse class="ink" fill="#DCE4E8" cx="566" cy="712" rx="22" ry="14" transform="rotate(-22 566 712)" />
+      <ellipse fill="#FFFFFF" cx="560" cy="708" rx="8" ry="4" transform="rotate(-22 560 708)" />
+
+      <ellipse class="ink" fill="#DCE4E8" cx="732" cy="718" rx="22" ry="14" transform="rotate(25 732 718)" />
+      <ellipse fill="#FFFFFF" cx="728" cy="713" rx="8" ry="4" transform="rotate(25 728 713)" />
+
+      <!-- Mound of Silver Coins Packed in Sack Mouth -->
+      <circle class="ink" fill="#B4C2C9" cx="614" cy="744" r="24" />
+      <circle class="ink" fill="#B4C2C9" cx="682" cy="746" r="24" />
+      <circle class="ink" fill="#DCE4E8" cx="648" cy="732" r="26" />
+      <circle fill="#FFFFFF" cx="640" cy="724" r="7" />
+
+      <ellipse class="ink" fill="#DCE4E8" cx="604" cy="766" rx="26" ry="16" transform="rotate(-10 604 766)" />
+      <ellipse fill="#FFFFFF" cx="596" cy="762" rx="9" ry="4" transform="rotate(-10 596 762)" />
+
+      <ellipse class="ink" fill="#DCE4E8" cx="692" cy="768" rx="26" ry="16" transform="rotate(12 692 768)" />
+      <ellipse fill="#FFFFFF" cx="686" cy="763" rx="9" ry="4" transform="rotate(12 686 763)" />
+
+      <ellipse class="ink" fill="#DCE4E8" cx="648" cy="762" rx="28" ry="18" />
+      <ellipse fill="#FFFFFF" cx="640" cy="756" rx="10" ry="5" />
+    </g>
+
+    <!-- Bulging Tied Burlap Sack Body (#C4A47C with #9E7F58 Cel Shadow) -->
+    <path class="ink-thick" fill="#C4A47C" d="
+      M 584 792
+      C 536 828, 506 908, 518 982
+      C 522 1010, 504 1038, 522 1052
+      C 540 1064, 562 1046, 586 1056
+      C 626 1072, 672 1072, 712 1056
+      C 736 1046, 758 1064, 776 1052
+      C 794 1038, 776 1010, 780 982
+      C 792 908, 762 828, 714 792 Z" />
+
+    <!-- Cel-Shaded Burlap Shadow (#9E7F58 along Right Side & Bottom Folds) -->
+    <path fill="#9E7F58" d="
+      M 684 796
+      C 734 838, 756 914, 742 986
+      C 730 1032, 668 1048, 594 1038
+      C 562 1034, 538 1022, 522 1004
+      C 522 1022, 510 1042, 522 1052
+      C 540 1064, 562 1046, 586 1056
+      C 626 1072, 672 1072, 712 1056
+      C 736 1046, 758 1064, 776 1052
+      C 794 1038, 776 1010, 780 982
+      C 792 908, 762 828, 714 792 Z" />
+
+    <!-- Cel-Shaded Left Highlight (#D9BD98) -->
+    <path fill="#D9BD98" d="
+      M 594 808
+      C 554 844, 530 912, 538 976
+      C 546 912, 568 848, 610 808 Z" />
+
+    <!-- Re-stroke Burlap Sack Body Outline -->
+    <path class="ink-thick" fill="none" d="
+      M 584 792
+      C 536 828, 506 908, 518 982
+      C 522 1010, 504 1038, 522 1052
+      C 540 1064, 562 1046, 586 1056
+      C 626 1072, 672 1072, 712 1056
+      C 736 1046, 758 1064, 776 1052
+      C 794 1038, 776 1010, 780 982
+      C 792 908, 762 828, 714 792 Z" />
+
+    <!-- Coin Bulge Contours & Burlap Weave Cross-Hatching (No Text!) -->
+    <path class="ink-detail" stroke="#7A5E3D" fill="none" d="M 568 912 C 584 928, 614 928, 628 910" />
+    <path class="ink-detail" stroke="#7A5E3D" fill="none" d="M 656 962 C 674 978, 704 976, 718 958" />
+    <path class="ink-detail" stroke="#7A5E3D" fill="none" d="M 592 862 L 626 874 M 602 850 L 614 884" />
+    <path class="ink-detail" stroke="#7A5E3D" fill="none" d="M 686 882 L 718 894 M 696 870 L 708 904" />
+
+    <!-- Cinched Rope Collar & Knot Around Sack Neck -->
+    <g class="ink">
+      <!-- Dangling Rope Ends -->
+      <path fill="#E3C488" d="M 704 792 C 734 804, 756 832, 748 858 L 726 852 C 730 832, 716 812, 694 804 Z" />
+      <!-- Horizontal Coiled Rope Cinch -->
+      <rect fill="#E3C488" x="572" y="772" width="152" height="22" rx="11" />
+      <rect fill="#C9A668" x="576" y="790" width="144" height="20" rx="10" />
+      <!-- Diagonal Rope Twist Lines -->
+      <line class="ink-detail" x1="606" y1="772" x2="594" y2="792" />
+      <line class="ink-detail" x1="638" y1="772" x2="626" y2="792" />
+      <line class="ink-detail" x1="670" y1="772" x2="658" y2="792" />
+      <line class="ink-detail" x1="702" y1="772" x2="690" y2="792" />
+      <!-- Rope Knot Ball -->
+      <circle fill="#E3C488" cx="712" cy="794" r="14" />
+    </g>
+  </g>
+</svg>

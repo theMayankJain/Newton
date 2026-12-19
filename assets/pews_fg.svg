@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <style>
+      .ink { fill: none; stroke: #111111; stroke-width: 5px; stroke-linecap: round; stroke-linejoin: round; }
+      .ink-pane { fill: none; stroke: #111111; stroke-width: 3px; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+
+    <g id="baluster">
+      <rect x="0" y="468" width="14" height="52" fill="#B87D4B" />
+      <rect x="0" y="468" width="5" height="52" fill="#D49B68" />
+      <line x1="0" y1="484" x2="14" y2="484" class="ink-pane" />
+      <line x1="0" y1="504" x2="14" y2="504" class="ink-pane" />
+      <rect x="0" y="468" width="14" height="52" class="ink" />
+    </g>
+
+    <g id="pew">
+      <!-- Subtle floor shadow -->
+      <rect x="-4" y="534" width="248" height="6" rx="3" fill="rgba(0,0,0,0.35)" />
+
+      <!-- Open see-through balusters (NO solid dark backing!) -->
+      <use href="#baluster" x="42" y="0" />
+      <use href="#baluster" x="78" y="0" />
+      <use href="#baluster" x="114" y="0" />
+      <use href="#baluster" x="150" y="0" />
+      <use href="#baluster" x="186" y="0" />
+
+      <!-- Left & Right End Posts -->
+      <rect x="0" y="466" width="22" height="54" fill="#B87D4B" class="ink" />
+      <rect x="0" y="466" width="7" height="54" fill="#D49B68" />
+      <rect x="0" y="466" width="22" height="54" class="ink" />
+
+      <rect x="218" y="466" width="22" height="54" fill="#B87D4B" class="ink" />
+      <rect x="218" y="466" width="7" height="54" fill="#D49B68" />
+      <rect x="218" y="466" width="22" height="54" class="ink" />
+
+      <!-- Bottom Baseboard Rail -->
+      <rect x="0" y="518" width="240" height="20" fill="#9A6336" class="ink" />
+      <rect x="0" y="518" width="240" height="7" fill="#B87D4B" />
+      <rect x="0" y="518" width="240" height="20" class="ink" />
+
+      <!-- Top Armrest Rail -->
+      <rect x="0" y="456" width="240" height="14" rx="4" fill="#B87D4B" class="ink" />
+      <rect x="0" y="456" width="240" height="5" rx="3" fill="#D49B68" />
+      <rect x="0" y="456" width="240" height="14" rx="4" class="ink" />
+    </g>
+  </defs>
+
+  <g id="pews-foreground">
+    <use href="#pew" x="90" y="0" />
+    <use href="#pew" x="630" y="0" />
+  </g>
+</svg>

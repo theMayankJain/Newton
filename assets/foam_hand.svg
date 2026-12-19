@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <style>
+      .ink {
+        fill: none;
+        stroke: #111111;
+        stroke-width: 8.5px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .ink-thick {
+        fill: none;
+        stroke: #111111;
+        stroke-width: 11px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .ink-med {
+        fill: none;
+        stroke: #111111;
+        stroke-width: 6px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .foam-print {
+        fill: none;
+        stroke: #FFFFFF;
+        stroke-width: 8px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        opacity: 0.9;
+      }
+    </style>
+  </defs>
+
+  <g id="giant_foam_middle_finger" transform="translate(0, 15) rotate(8 300 400)">
+    <path fill="#D93832" d="
+      M 160 620
+      L 160 420
+      A 35 35 0 0 1 230 420
+      L 230 210
+      A 45 45 0 0 1 320 210
+      L 320 420
+      A 35 35 0 0 1 390 420
+      A 30 30 0 0 1 450 420
+      L 450 620
+      A 20 20 0 0 1 430 640
+      L 180 640
+      A 20 20 0 0 1 160 620 Z" />
+
+    <g fill="none" stroke="#FF8A85" stroke-width="14" stroke-linecap="round">
+      <path d="M 174 610 L 174 435 C 174 415, 185 410, 200 412" />
+      <path d="M 244 400 L 244 210 C 244 190, 255 175, 275 175" />
+    </g>
+
+    <g fill="none" stroke="#9E1F1B" stroke-width="16" stroke-linecap="round">
+      <path d="M 306 185 C 315 195, 306 210, 306 220 L 306 410" />
+      <path d="M 376 425 L 376 430" />
+      <path d="M 436 430 L 436 610 C 436 625, 420 626, 400 626" />
+    </g>
+
+    <g fill="#9E1F1B" opacity="0.6">
+      <circle cx="260" cy="270" r="3.5" />
+      <circle cx="285" cy="290" r="2.5" />
+      <circle cx="250" cy="310" r="3" />
+      <circle cx="290" cy="340" r="4" />
+      <circle cx="350" cy="460" r="3" />
+      <circle cx="390" cy="500" r="3.5" />
+      <circle cx="410" cy="480" r="2" />
+      <circle cx="420" cy="520" r="4" />
+      <circle cx="370" cy="550" r="2.5" />
+    </g>
+
+    <path fill="#3D0B09" class="ink-thick" d="M 220 640 C 220 590, 390 590, 390 640 Z" />
+    <path fill="#210504" d="M 240 640 C 240 610, 370 610, 370 640 Z" />
+
+    <g class="foam-print">
+      <path d="M 185 615 L 185 440 C 185 430, 200 425, 205 430" />
+      <path d="M 255 420 L 255 220 A 20 20 0 0 1 295 220 L 295 420" />
+      <path d="M 345 425 A 15 15 0 0 1 365 425" />
+      <path d="M 405 425 A 10 10 0 0 1 425 435 L 425 615" />
+      <path d="M 230 420 L 230 450" />
+      <path d="M 320 420 L 320 450" />
+      <path d="M 390 420 L 390 440" />
+    </g>
+
+    <path class="ink-med" d="M 260 300 Q 275 305 290 300" />
+    <path class="ink-med" d="M 265 240 Q 275 245 285 240" />
+
+    <path class="ink-thick" d="
+      M 160 620
+      L 160 420
+      A 35 35 0 0 1 230 420
+      L 230 210
+      A 45 45 0 0 1 320 210
+      L 320 420
+      A 35 35 0 0 1 390 420
+      A 30 30 0 0 1 450 420
+      L 450 620
+      A 20 20 0 0 1 430 640
+      L 180 640
+      A 20 20 0 0 1 160 620 Z" />
+
+    <path fill="#D93832" d="
+      M 160 540
+      C 90 530, 90 440, 150 440
+      L 250 440
+      A 40 40 0 0 1 290 480
+      A 40 40 0 0 1 250 520
+      L 160 540 Z" />
+
+    <path fill="none" stroke="#FF8A85" stroke-width="12" stroke-linecap="round" d="
+      M 130 515 C 110 500, 110 460, 150 455 L 240 455 A 25 25 0 0 1 270 480" />
+
+    <path fill="none" stroke="#9E1F1B" stroke-width="14" stroke-linecap="round" d="
+      M 275 495 A 25 25 0 0 1 245 506 L 160 524" />
+
+    <g fill="#9E1F1B" opacity="0.6">
+      <circle cx="160" cy="480" r="3" />
+      <circle cx="180" cy="460" r="2" />
+      <circle cx="210" cy="490" r="3.5" />
+      <circle cx="240" cy="475" r="2.5" />
+    </g>
+
+    <path class="foam-print" d="
+      M 140 510
+      C 120 505, 120 455, 155 455
+      L 245 455
+      A 25 25 0 0 1 270 480
+      A 25 25 0 0 1 245 505
+      L 170 515" />
+
+    <path class="ink-med" d="M 235 470 Q 240 480 235 490" />
+
+    <path class="ink-thick" d="
+      M 160 540
+      C 90 530, 90 440, 150 440
+      L 250 440
+      A 40 40 0 0 1 290 480
+      A 40 40 0 0 1 250 520
+      L 160 540 Z" />
+  </g>
+</svg>

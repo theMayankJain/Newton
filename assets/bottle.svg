@@ -1,0 +1,32 @@
+<svg viewBox="0 0 864 1184" width="864" height="1184" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="#111111" stroke-width="4" stroke-linecap="round">
+    <line x1="275" y1="965" x2="365" y2="958" />
+    <line x1="305" y1="974" x2="555" y2="960" />
+    <line x1="395" y1="982" x2="595" y2="970" />
+    <line x1="510" y1="965" x2="605" y2="960" />
+  </g>
+  <g stroke="#111111" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M 392 435 L 472 435 L 474 525 C 476 565, 528 595, 530 655 L 530 925 Q 530 955 495 958 L 369 958 Q 334 955 334 925 L 334 655 C 336 595, 388 565, 390 525 Z" fill="#438E55" stroke-width="10" />
+    <path d="M 465 440 L 468 525 C 470 568, 518 598, 520 655 L 520 922 Q 520 946 492 948 L 455 948 Q 480 942 480 915 L 480 655 C 478 602, 448 568, 446 525 L 445 440 Z" fill="#2E6B3E" stroke="none" />
+    <path d="M 358 655 C 358 612, 396 582, 402 535 L 404 455 L 418 455 L 416 535 C 412 582, 378 612, 378 655 L 378 910 L 358 910 Z" fill="#76C285" stroke="none" />
+    <path d="M 366 665 L 366 885" fill="none" stroke="#CBEAD1" stroke-width="7" />
+    <path d="M 366 908 L 366 922" fill="none" stroke="#CBEAD1" stroke-width="7" />
+    <path d="M 408 468 L 406 522" fill="none" stroke="#CBEAD1" stroke-width="6" />
+    <rect x="384" y="422" width="96" height="22" rx="10" fill="#438E55" stroke-width="9" />
+    <path d="M 398 375 L 466 375 L 460 422 L 404 422 Z" fill="#C49A6C" stroke-width="9" />
+    <circle cx="418" cy="392" r="2.5" fill="#111111" stroke="none" />
+    <circle cx="442" cy="388" r="2.5" fill="#111111" stroke="none" />
+    <circle cx="430" cy="406" r="2.5" fill="#111111" stroke="none" />
+    <circle cx="448" cy="408" r="2" fill="#111111" stroke="none" />
+    <rect x="362" y="695" width="140" height="145" rx="8" fill="#FBF9F5" stroke-width="7" />
+    <rect x="372" y="705" width="120" height="125" rx="4" fill="none" stroke="#8C8B88" stroke-width="3" />
+    <path d="M 388 735 L 476 735" fill="none" stroke="#111111" stroke-width="6" />
+    <path d="M 398 758 L 466 758" fill="none" stroke="#555555" stroke-width="4" />
+    <circle cx="432" cy="795" r="16" fill="#D93832" stroke-width="5" />
+    <path d="M 432 779 Q 438 770 445 768" fill="none" stroke="#559E44" stroke-width="4" />
+  </g>
+  <g fill="none" stroke="#111111" stroke-width="4.5" stroke-linecap="round">
+    <path d="M 315 545 L 315 575 M 300 560 L 330 560" />
+    <path d="M 565 635 L 565 655 M 555 645 L 575 645" />
+  </g>
+</svg>

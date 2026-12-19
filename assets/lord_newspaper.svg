@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 340" width="320" height="340">
+  <defs>
+    <style>
+      .ink { stroke: #111111; stroke-width: 6px; stroke-linecap: round; stroke-linejoin: round; }
+      .ink-thin { stroke: #111111; stroke-width: 3.5px; stroke-linecap: round; stroke-linejoin: round; }
+      .arm { fill: none; stroke: #111111; stroke-width: 9px; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <!-- Raised Giant Open Broadsheet (hidden; drawn separately via newspaper_open.svg) -->
+  <g id="newspaper_open" display="none">
+    <!-- Left & Right open pages -->
+    <path d="M 28 24 L 160 34 L 292 24 L 298 192 L 160 202 L 22 192 Z" fill="#F5EEDB" class="ink" />
+    <!-- Center crease -->
+    <line x1="160" y1="34" x2="160" y2="202" class="ink-thin" />
+    <!-- Page shading -->
+    <polygon points="160,34 292,24 298,192 160,202" fill="#E6DEC8" />
+    <path d="M 28 24 L 160 34 L 292 24 L 298 192 L 160 202 L 22 192 Z" fill="none" class="ink" />
+    <line x1="160" y1="34" x2="160" y2="202" class="ink-thin" />
+    <!-- Masthead -->
+    <text x="160" y="62" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="18" fill="#111111" letter-spacing="1">THE LONDON GAZETTE</text>
+    <line x1="42" y1="70" x2="148" y2="73" class="ink-thin" />
+    <line x1="172" y1="73" x2="278" y2="70" class="ink-thin" />
+    <!-- Comic news columns -->
+    <rect x="44" y="84" width="44" height="36" fill="#D5CCB4" class="ink-thin" />
+    <line x1="98" y1="88" x2="146" y2="89" class="ink-thin" />
+    <line x1="98" y1="100" x2="146" y2="101" class="ink-thin" />
+    <line x1="98" y1="112" x2="146" y2="113" class="ink-thin" />
+    <line x1="44" y1="134" x2="146" y2="136" class="ink-thin" />
+    <line x1="44" y1="148" x2="146" y2="150" class="ink-thin" />
+    <line x1="44" y1="162" x2="132" y2="164" class="ink-thin" />
+
+    <line x1="174" y1="89" x2="274" y2="86" class="ink-thin" />
+    <line x1="174" y1="102" x2="274" y2="99" class="ink-thin" />
+    <line x1="174" y1="115" x2="274" y2="112" class="ink-thin" />
+    <rect x="174" y="128" width="96" height="44" fill="#D5CCB4" class="ink-thin" />
+    <!-- Stick hands gripping sides -->
+    <circle cx="24" cy="148" r="8" fill="#F9CEAA" class="ink-thin" />
+    <circle cx="296" cy="148" r="8" fill="#F9CEAA" class="ink-thin" />
+  </g>
+
+  <!-- Seated Lord (Back / 3/4-Back View) -->
+  <g id="lord_body">
+    <!-- Static raised arms hidden; drawn dynamically in Canvas -->
+    <g id="static_arms" display="none">
+      <path d="M 104 228 Q 52 212 30 154" class="arm" />
+      <path d="M 216 228 Q 268 212 290 154" class="arm" />
+    </g>
+
+    <!-- Burgundy Velvet Coat Torso -->
+    <path d="M 96 216 Q 160 204 224 216 L 236 336 L 84 336 Z" fill="#7A1E2E" class="ink" />
+    <!-- Cel shadow on right side -->
+    <path d="M 164 210 Q 196 210 224 216 L 236 336 L 164 336 Z" fill="#5A1320" />
+    <path d="M 96 216 Q 160 204 224 216 L 236 336 L 84 336 Z" fill="none" class="ink" />
+    <!-- Coat center seam & gold buttons -->
+    <line x1="160" y1="216" x2="160" y2="334" class="ink-thin" />
+
+    <!-- Big Curly Powdered Wig (Back View) -->
+    <path d="M 110 208 C 94 200, 92 162, 110 144 C 118 118, 202 118, 210 144 C 228 162, 226 200, 210 208 C 194 224, 126 224, 110 208 Z" fill="#EAE6DF" class="ink" />
+    <path d="M 164 126 C 192 128, 205 138, 210 144 C 228 162, 226 200, 210 208 C 198 220, 178 222, 164 220 Z" fill="#CFC9BE" />
+    <path d="M 110 208 C 94 200, 92 162, 110 144 C 118 118, 202 118, 210 144 C 228 162, 226 200, 210 208 C 194 224, 126 224, 110 208 Z" fill="none" class="ink" />
+    <!-- Wig curls -->
+    <path d="M 122 156 Q 134 148 144 158" fill="none" class="ink-thin" />
+    <path d="M 176 158 Q 186 148 198 156" fill="none" class="ink-thin" />
+    <path d="M 116 184 Q 128 178 136 188" fill="none" class="ink-thin" />
+    <path d="M 184 188 Q 192 178 204 184" fill="none" class="ink-thin" />
+  </g>
+</svg>

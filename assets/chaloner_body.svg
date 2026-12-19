@@ -1,0 +1,164 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="432 0 432 592" width="432" height="592">
+<defs>
+    <style>
+      .ink {
+        stroke: #111111;
+        stroke-width: 8.5px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .ink-thick {
+        stroke: #111111;
+        stroke-width: 9px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .ink-limb {
+        stroke: #111111;
+        stroke-width: 14px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        fill: none;
+      }
+      .ink-detail {
+        stroke: #111111;
+        stroke-width: 5px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+<g id="chaloner">
+    <g display="none"><!-- Stickman Legs & Feet (14px Strokes, Feet Planted at y=540) -->
+    <path class="ink-limb" d="M 618 432 Q 604 486 610 538" />
+    <path class="ink-limb" d="M 684 432 Q 702 486 694 538" />
+    <ellipse cx="598" cy="540" rx="20" ry="9" transform="rotate(-6 598 540)" fill="#111111" />
+    <ellipse cx="682" cy="540" rx="20" ry="9" transform="rotate(-4 682 540)" fill="#111111" />
+
+    <!-- Stickman Arms & Hands (14px Strokes, Cocky Pose Toss-Up Coin + Hand on Hip) -->
+    <!-- Left Arm (Tossing Fake Silver Coin) -->
+    <path class="ink-limb" d="M 592 332 Q 534 368 514 314" />
+    <!-- Right Arm (Resting Smugly on Hip) -->
+    <path class="ink-limb" d="M 708 334 Q 774 372 722 414" />
+    <!-- Left Hand + Shiny Fake Silver Coin -->
+    <path d="M 514 314 C 500 314, 494 302, 502 294 C 510 288, 524 294, 526 304 C 528 312, 522 316, 514 314 Z" fill="#111111" />
+    <circle class="ink-detail" fill="#DCE4E8" cx="508" cy="268" r="14" />
+    <!-- Right Hand on Hip -->
+    <path d="M 722 414 C 712 412, 704 420, 708 428 C 712 434, 724 432, 730 424 C 734 418, 728 415, 722 414 Z" fill="#111111" />
+
+    </g><!-- Back Layer of Dark Curly Wig (Left Side) -->
+    <path class="ink" fill="#3B261A" d="
+      M 574 148
+      C 542 152, 528 182, 544 206
+      C 524 222, 528 254, 550 268
+      C 534 288, 546 318, 572 318
+      L 592 280 Z" />
+
+    <!-- Flashy 1690s Burgundy Gentleman-Criminal Coat & Ruffled Cravat -->
+    <g class="ink">
+      <!-- Main Burgundy Coat Body (Flared Coattails) -->
+      <path fill="#8A2438" d="
+        M 594 300
+        L 708 300
+        L 732 436
+        Q 706 452 678 448
+        L 658 420
+        L 640 448
+        Q 598 448 570 432
+        Q 576 364 594 300 Z" />
+      <!-- Coat Cel Shadow (Right Side) -->
+      <path fill="#611524" stroke="none" d="
+        M 676 304 L 708 304 L 728 432 Q 704 446 678 444 L 664 420 Z" />
+      <path fill="none" d="
+        M 594 300
+        L 708 300
+        L 732 436
+        Q 706 452 678 448
+        L 658 420
+        L 640 448
+        Q 598 448 570 432
+        Q 576 364 594 300 Z" />
+
+      <!-- Gold-Trimmed Upturned Lapels (Facing Left) -->
+      <polygon fill="#5C1322" points="594,300 582,342 608,356 624,300" />
+      <polygon fill="#5C1322" points="658,300 676,348 644,364 636,300" />
+
+      <!-- Ruffled White Lace Cravat (Jutting Left) -->
+      <path fill="#FBF9F5" d="
+        M 598 302
+        L 642 302
+        L 646 356
+        Q 636 366 626 356
+        Q 614 368 604 356
+        Q 592 362 590 348 Z" />
+      <path class="ink-detail" fill="none" d="M 610 310 L 606 350 M 626 310 L 626 352" />
+    </g>
+
+    <!-- Flashy Gold Coat Buttons -->
+    <g class="ink-detail" fill="#F2C14E">
+      <circle cx="634" cy="378" r="5" />
+      <circle cx="632" cy="400" r="5" />
+      <circle cx="630" cy="422" r="5" />
+    </g>
+
+    <!-- Round Cyanide & Happiness Head (#F9CEAA, Facing Slightly Left) -->
+    <ellipse class="ink-thick" cx="648" cy="212" rx="88" ry="92" fill="#F9CEAA" />
+
+    <g id="chaloner-static-face" display="none">
+    <!-- Eyebrows (Cocky Arched Left, Low Slanted Right) -->
+    <path class="ink-detail" fill="none" d="M 580 166 Q 596 150 614 166" />
+    <path class="ink-detail" fill="none" d="M 642 172 L 678 162" />
+    <!-- Dot Eyes (Looking Left) -->
+    <ellipse cx="600" cy="198" rx="8.5" ry="11" fill="#111111" />
+    <ellipse cx="658" cy="198" rx="8.5" ry="11" fill="#111111" />
+    <!-- Cocky Smirk & Dimple -->
+    <path class="ink-detail" fill="#111111" d="
+      M 592 242
+      C 614 260, 654 256, 674 234
+      C 668 258, 642 272, 616 266
+      C 600 262, 594 252, 592 242 Z" />
+    <path fill="#D96B66" d="M 614 262 C 624 254, 642 254, 650 260 C 638 266, 624 266, 614 262 Z" />
+    <path class="ink-detail" fill="none" d="M 678 226 Q 686 232 680 242" />
+
+    </g>
+
+    <!-- Front Layer of Dark Curly Wig (Right Shoulder Curls) -->
+    <path class="ink" fill="#3B261A" d="
+      M 692 138
+      C 728 142, 748 172, 732 202
+      C 756 220, 752 256, 728 274
+      C 750 294, 738 328, 708 326
+      C 686 324, 682 296, 696 278
+      C 680 260, 684 232, 702 216
+      C 686 196, 686 164, 692 138 Z" />
+    <!-- Wig Curl Detail Lines -->
+    <path class="ink-detail" stroke="#21140D" fill="none" d="M 712 184 Q 724 194 714 206" />
+    <path class="ink-detail" stroke="#21140D" fill="none" d="M 718 236 Q 730 246 718 258" />
+    <path class="ink-detail" stroke="#21140D" fill="none" d="M 712 288 Q 724 298 712 310" />
+
+    <!-- 1690s Aristocratic Tricorn Hat (Black with Gold Trim) -->
+    <g class="ink">
+      <!-- Back Hat Crown -->
+      <path fill="#2A2D34" d="M 578 132 C 584 82, 698 78, 714 132 Z" />
+      <!-- Upturned Three-Cornered Brim -->
+      <path fill="#1E2026" d="
+        M 532 136
+        C 554 98, 606 112, 644 88
+        C 682 112, 744 96, 768 138
+        C 716 158, 586 158, 532 136 Z" />
+      <!-- Gold Braid Trim Along Tricorn Edge -->
+      <path stroke="#F2C14E" stroke-width="5" fill="none" d="
+        M 544 134
+        C 564 106, 608 118, 644 96
+        C 680 118, 732 104, 756 136" />
+      <!-- Re-stroke Tricorn Brim Outline -->
+      <path fill="none" d="
+        M 532 136
+        C 554 98, 606 112, 644 88
+        C 682 112, 744 96, 768 138
+        C 716 158, 586 158, 532 136 Z" />
+    </g>
+  </g>
+</svg>
+
+

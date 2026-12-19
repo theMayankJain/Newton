@@ -1,0 +1,117 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="432 592 432 592" width="432" height="592">
+<defs>
+    <style>
+      .ink {
+        stroke: #111111;
+        stroke-width: 8px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .ink-thick {
+        stroke: #111111;
+        stroke-width: 9px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .ink-med {
+        stroke: #111111;
+        stroke-width: 7px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+<g id="diary">
+    <!-- Dangling Swallowtail Ribbon Bookmark at Bottom -->
+    <path class="ink" fill="#C82828" d="
+      M 642 1018
+      C 644 1054 630 1084 614 1112
+      L 646 1096
+      L 666 1116
+      C 672 1084 676 1052 674 1018 Z" />
+
+    <!-- Back Leather Cover Board (Visible behind thick page block on right & top) -->
+    <polygon class="ink-thick" fill="#4D1E19" points="562,698 764,678 784,992 582,1022" />
+
+    <!-- Thick Cream Page Block (Top Edge & Right Vertical Side Wall) -->
+    <polygon class="ink" fill="#F2E3B6" points="524,724 568,698 760,680 778,988 738,1020 544,1040" />
+    <!-- Cel-Shaded Right Page Block Wall -->
+    <polygon fill="#D8C48E" points="718,706 760,680 778,988 738,1020" />
+    <polygon class="ink" fill="none" points="524,724 568,698 760,680 778,988 738,1020 544,1040" />
+
+    <!-- Riffled Page Lines (Top & Side Page Edges) -->
+    <line class="ink-med" x1="540" y1="714" x2="736" y2="695" />
+    <line class="ink-med" x1="732" y1="704" x2="752" y2="1008" />
+    <line class="ink-med" x1="746" y1="692" x2="766" y2="998" />
+
+    <!-- Thick Ribbed Leather Spine (Left Side Wall) -->
+    <path class="ink-thick" fill="#5C241E" d="
+      M 548 698
+      C 516 700 498 716 502 738
+      L 522 1038
+      C 526 1054 544 1060 564 1048
+      L 544 732 Z" />
+    <!-- Spine Highlight Strip -->
+    <path fill="#8F3F36" d="M 512 732 L 532 1036 L 544 1042 L 524 734 Z" />
+    <path class="ink-thick" fill="none" d="
+      M 548 698
+      C 516 700 498 716 502 738
+      L 522 1038
+      C 526 1054 544 1060 564 1048
+      L 544 732 Z" />
+
+    <!-- Chunky Raised Spine Ribs -->
+    <path class="ink-med" fill="none" d="M 503 778 C 514 768 534 768 547 778" />
+    <path class="ink-med" fill="none" d="M 507 842 C 518 832 538 832 551 842" />
+    <path class="ink-med" fill="none" d="M 511 906 C 522 896 542 896 555 906" />
+    <path class="ink-med" fill="none" d="M 515 970 C 526 960 546 960 559 970" />
+
+    <!-- Front Leather Cover Board (#7A352E with #514E6E Inlaid Center Panel) -->
+    <polygon class="ink-thick" fill="#7A352E" points="528,728 724,708 744,1022 548,1048" />
+    <!-- Cel-Shaded Cover Depth Along Bottom & Right -->
+    <polygon fill="#5C241E" points="548,1022 742,996 744,1022 548,1048" />
+    <polygon class="ink-thick" fill="none" points="528,728 724,708 744,1022 548,1048" />
+
+    <!-- Inlaid Slate-Indigo (#514E6E) Decorative Diamond & Frame (No Text!) -->
+        <polygon class="ink-med" fill="#514E6E" points="564,764 692,750 708,988 580,1006" />
+        <g transform="translate(636, 875) rotate(-5)">
+      <rect class="ink-med" fill="#F2E3B6" x="-64" y="-92" width="128" height="184" rx="10" />
+      <text x="0" y="-34" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="27" fill="#111111">PHYSICS</text>
+      <text x="0" y="6" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="22" fill="#7A352E">BY</text>
+      <text x="0" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="30" fill="#7A352E">HOOKE</text>
+    </g>
+
+    <!-- Brass Corner Clasps / Protectors -->
+    <!-- Top-Right Brass Corner -->
+    <polygon class="ink-med" fill="#E8AC38" points="724,708 672,713 728,764" />
+    <circle fill="#111111" cx="708" cy="726" r="4" />
+    <!-- Bottom-Right Brass Corner -->
+    <polygon class="ink-med" fill="#E8AC38" points="744,1022 692,1029 740,966" />
+    <circle fill="#111111" cx="726" cy="1008" r="4" />
+    <!-- Top-Left Spine Corner Brass Trim -->
+    <polygon class="ink-med" fill="#E8AC38" points="528,728 574,723 532,776" />
+    <!-- Bottom-Left Spine Corner Brass Trim -->
+    <polygon class="ink-med" fill="#E8AC38" points="548,1048 594,1042 544,994" />
+
+    <!-- Heavy Brass Locking Clasps Wrap Around Right Page Block -->
+    <path class="ink-med" fill="#E8AC38" d="
+      M 710 798
+      L 754 792
+      L 770 778
+      L 772 806
+      L 756 820
+      L 712 826 Z" />
+    <circle fill="#111111" cx="726" cy="811" r="4" />
+
+    <path class="ink-med" fill="#E8AC38" d="
+      M 718 914
+      L 762 908
+      L 778 894
+      L 780 922
+      L 764 936
+      L 720 942 Z" />
+    <circle fill="#111111" cx="734" cy="927" r="4" />
+  </g>
+</svg>
+
+

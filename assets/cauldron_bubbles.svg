@@ -1,0 +1,31 @@
+﻿<svg viewBox="0 0 864 1184" width="864" height="1184" xmlns="http://www.w3.org/2000/svg">
+<!-- Floating Bubbles Rising Above Cauldron -->
+  <g stroke="#111111" stroke-width="7">
+    <!-- Large Bubble Left -->
+    <circle cx="355" cy="485" r="28" fill="#8CE667" />
+    <path d="M 342 473 Q 354 465 366 474" fill="none" stroke="#E4FFD6" stroke-width="5" stroke-linecap="round" />
+
+    <!-- Medium Bubble Right -->
+    <circle cx="505" cy="455" r="22" fill="#8CE667" />
+    <path d="M 495 446 Q 504 440 513 447" fill="none" stroke="#E4FFD6" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Small Bubble Center -->
+    <circle cx="435" cy="512" r="14" fill="#8CE667" />
+    <circle cx="430" cy="507" r="3" fill="#E4FFD6" stroke="none" />
+
+    <!-- High Tiny Bubble -->
+    <circle cx="408" cy="395" r="11" fill="#8CE667" />
+  </g>
+
+  <!-- Popped Bubble Burst Effect -->
+  <g fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round">
+    <path d="M 485 355 L 472 340" />
+    <path d="M 505 348 L 505 328" />
+    <path d="M 525 356 L 538 342" />
+    <path d="M 530 375 L 548 375" />
+    <path d="M 480 375 L 462 375" />
+    <circle cx="505" cy="368" r="4" fill="#63C74D" stroke="none" />
+  </g>
+
+  
+</svg>

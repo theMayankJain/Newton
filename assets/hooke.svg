@@ -1,0 +1,199 @@
+﻿<svg viewBox="0 0 864 1184" width="864" height="1184" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background (Remove or hide <g id="bg-layer" display="none"> for transparent game sprite) -->
+  <g id="bg-layer" display="none">
+    <rect width="864" height="1184" fill="#F9F4E6" />
+
+    <!-- Ground Shadow Lines (Same floor level as Newton) -->
+    <g stroke="#111111" stroke-width="4" stroke-linecap="round">
+      <line x1="225" y1="1102" x2="300" y2="1095" />
+      <line x1="270" y1="1108" x2="355" y2="1097" />
+      <line x1="390" y1="1102" x2="480" y2="1092" />
+      <line x1="395" y1="1109" x2="520" y2="1095" />
+      <line x1="485" y1="1109" x2="525" y2="1105" />
+      <line x1="565" y1="1097" x2="605" y2="1095" />
+      <line x1="550" y1="1105" x2="625" y2="1098" />
+    </g>
+  </g>
+
+  <!-- ================================================================= -->
+  <!-- LEGS & FEET (Shorter, Slightly Bent-Knee Stickman Legs)           -->
+  <!-- ================================================================= -->
+  <g id="legs">
+    <g fill="none" stroke="#111111" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Left Leg (Shorter & slightly bowed) -->
+      <path d="M 346 955 Q 320 1030 330 1100" />
+      <!-- Right Leg (Shorter & slightly bent forward) -->
+      <path d="M 498 952 Q 534 1025 524 1090" />
+    </g>
+    <!-- Feet (Planted on exact same ground line as Newton) -->
+    <ellipse cx="314" cy="1102" rx="26" ry="11" transform="rotate(-6 314 1102)" fill="#111111" />
+    <ellipse cx="544" cy="1092" rx="26" ry="11" transform="rotate(8 544 1092)" fill="#111111" />
+  </g>
+
+  <!-- ================================================================= -->
+  <!-- ARMS & HANDS (Lowered to Match Stooped Torso)                     -->
+  <!-- ================================================================= -->
+  <g id="arms">
+    <g fill="none" stroke="#111111" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Left Arm (Resting on crooked hip behind stooped back) -->
+      <path d="M 292 775 Q 198 830 284 896" />
+      <!-- Right Arm (Raised from forward-slumped shoulder in smug point) -->
+      <path d="M 548 776 Q 642 835 694 714" />
+    </g>
+
+    <!-- Left Hand (On Hip) -->
+    <path d="M 284 896 C 298 893, 312 903, 310 913 C 308 921, 296 919, 288 913 C 280 907, 270 911, 266 901 C 262 891, 274 897, 284 896 Z" fill="#111111" />
+
+    <!-- Right Hand (Pointing Index Finger Upward) -->
+    <path d="M 694 714 C 684 710, 678 698, 684 688 C 688 682, 696 686, 698 678 L 706 644 C 708 634, 720 636, 718 646 L 710 682 C 720 684, 726 694, 720 704 C 714 714, 704 718, 694 714 Z" fill="#111111" />
+  </g>
+
+  <!-- ================================================================= -->
+  <!-- STOOPED COAT & CRAVAT (Hunched Upper Back, Forward-Leaning Chest) -->
+  <!-- ================================================================= -->
+  <g id="coat" stroke="#111111" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Coat Main Body (Arched upper-left back hump, leaning forward to right) -->
+    <path d="
+      M 282 742
+      C 274 684, 342 672, 412 704
+      L 538 728
+      L 562 932
+      Q 526 958 484 964
+      L 462 922
+      L 432 966
+      Q 348 966 280 936
+      Q 264 832 282 742 Z"
+      fill="#783240" />
+
+    <!-- Hunched Back Contour Line for Extra Stoop Readability -->
+    <path d="M 296 728 Q 324 702 368 712" fill="none" stroke-width="6" />
+
+    <!-- Center Coat Seam (Slanted forward with his stoop) -->
+    <path d="M 474 812 L 462 922" fill="none" />
+
+    <!-- Left Lapel (Curving down from stooped neck) -->
+    <path d="M 366 716 L 372 772 L 418 784 L 442 818 L 458 798 L 392 718 Z" fill="#5C222E" />
+
+    <!-- Right Lapel -->
+    <path d="M 538 728 L 556 758 L 520 782 L 508 810 L 494 794 L 522 728 Z" fill="#5C222E" />
+
+    <!-- White Undershirt Collar (Shifted forward with craning neck) -->
+    <path d="M 392 718 Q 460 742 522 728 L 510 786 L 442 786 Z" fill="#FBF9F5" />
+
+    <!-- Ruffled Cravat / Jabot (Hanging from forward-jutting collar) -->
+    <path d="M 442 736 L 508 736 L 524 824 Q 512 838 498 826 Q 484 842 470 828 Q 456 840 444 826 Q 432 832 434 816 Z" fill="#FBF9F5" />
+
+    <!-- Cravat Pleat Folds -->
+    <path d="M 458 746 L 452 818 M 474 746 L 474 822 M 490 746 L 496 818" fill="none" stroke-width="4" />
+  </g>
+
+  <!-- Brass Coat Buttons & Buttonholes -->
+  <g id="coat-buttons" stroke="#111111" stroke-width="4">
+    <circle cx="454" cy="846" r="5.5" fill="#E8B948" />
+    <circle cx="451" cy="880" r="5.5" fill="#E8B948" />
+    <circle cx="448" cy="914" r="5.5" fill="#E8B948" />
+    <line x1="486" y1="844" x2="498" y2="844" stroke-linecap="round" />
+    <line x1="484" y1="878" x2="496" y2="878" stroke-linecap="round" />
+    <line x1="482" y1="912" x2="494" y2="912" stroke-linecap="round" />
+  </g>
+
+  <!-- ================================================================= -->
+  <!-- BACK LAYER OF HAIR (Lowered & Shifted Forward with Craned Head)   -->
+  <!-- ================================================================= -->
+  <path id="wig-back" d="
+    M 552 418
+    C 604 412, 636 446, 628 488
+    C 662 508, 672 552, 644 584
+    C 672 614, 666 656, 642 676
+    C 666 706, 656 750, 618 764
+    C 594 774, 568 762, 558 744 Z"
+    fill="#4A3326" stroke="#111111" stroke-width="9" stroke-linejoin="round" />
+
+  <!-- ================================================================= -->
+  <!-- HEAD (Lower & Jutting Forward from Stooped Shoulders)             -->
+  <!-- ================================================================= -->
+  <ellipse id="head" cx="476" cy="572" rx="150" ry="158" transform="rotate(6 476 572)" fill="#F9CEAA" stroke="#111111" stroke-width="10" />
+
+  <!-- ================================================================= -->
+  <!-- FACIAL EXPRESSIONS (1-Frame Snap Toggle Groups)                   -->
+  <!-- ================================================================= -->
+
+  <!-- EXPRESSION 1 (ACTIVE): SMUG / CRANING UPWARD GRIN -->
+  <g id="face-smug">
+    <!-- Left Eyebrow (Cocky Slant Down) -->
+    <path d="M 422 508 L 474 522" fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round" />
+    <!-- Right Eyebrow (Smugly Arched High) -->
+    <path d="M 538 492 Q 564 468 590 490" fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round" />
+
+    <!-- Dot Eyes (Looking slightly upward & forward from his stooped posture) -->
+    <ellipse cx="456" cy="554" rx="13" ry="16" fill="#111111" />
+    <ellipse cx="564" cy="548" rx="13" ry="16" fill="#111111" />
+
+    <!-- Insufferably Smug Grin -->
+    <path d="M 442 612 C 474 642, 540 634, 570 598 C 562 634, 526 660, 482 652 C 454 646, 444 628, 442 612 Z" fill="#111111" stroke="#111111" stroke-width="5" stroke-linejoin="round" />
+    <!-- Tongue -->
+    <path d="M 476 648 C 490 632, 516 632, 530 644 C 512 654, 490 654, 476 648 Z" fill="#D96B66" />
+    <!-- Smug Cheek Dimple -->
+    <path d="M 576 588 Q 586 596 580 608" fill="none" stroke="#111111" stroke-width="4" stroke-linecap="round" />
+  </g>
+
+  <!-- EXPRESSION 2 (TOGGLEABLE): PANICKED / PUDDING-IN-FACE / APPLE CHASE -->
+  <g id="face-panicked" display="none">
+    <path d="M 418 494 Q 444 478 468 500" fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round" />
+    <path d="M 540 498 Q 564 478 588 494" fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round" />
+    <ellipse cx="454" cy="552" rx="15" ry="19" fill="#111111" />
+    <ellipse cx="564" cy="548" rx="15" ry="19" fill="#111111" />
+    <ellipse cx="510" cy="628" rx="34" ry="26" fill="#111111" stroke="#111111" stroke-width="5" />
+    <path d="M 488 644 C 500 630, 520 630, 532 644 C 518 654, 502 654, 488 644 Z" fill="#D96B66" />
+  </g>
+
+  <!-- EXPRESSION 3 (TOGGLEABLE): FURIOUS / PORTRAIT SABOTAGED -->
+  <g id="face-furious" display="none">
+    <path d="M 416 494 L 474 528" fill="none" stroke="#111111" stroke-width="7" stroke-linecap="round" />
+    <path d="M 594 492 L 536 526" fill="none" stroke="#111111" stroke-width="7" stroke-linecap="round" />
+    <ellipse cx="454" cy="554" rx="13" ry="15" fill="#111111" />
+    <ellipse cx="564" cy="550" rx="13" ry="15" fill="#111111" />
+    <path d="M 456 630 Q 508 600 560 628 L 552 648 Q 508 626 464 648 Z" fill="#FFFFFF" stroke="#111111" stroke-width="6" stroke-linejoin="round" />
+  </g>
+
+  <!-- ================================================================= -->
+  <!-- FRONT & TOP HAIR CURLS (Draping Over Hunched Shoulders)           -->
+  <!-- ================================================================= -->
+  <path id="wig-front" d="
+    M 342 772
+    C 308 792, 266 770, 272 732
+    C 236 726, 222 684, 246 652
+    C 212 626, 214 572, 252 546
+    C 234 510, 250 470, 286 456
+    C 282 412, 326 382, 370 390
+    C 396 352, 458 350, 490 384
+    C 522 350, 578 358, 596 400
+    C 628 410, 646 446, 624 478
+    C 600 460, 574 458, 546 464
+    C 518 462, 496 446, 488 422
+    C 474 462, 424 484, 380 476
+    C 388 494, 378 514, 354 522
+    C 368 550, 364 584, 342 602
+    C 370 624, 374 660, 352 686
+    C 380 708, 382 750, 342 772 Z"
+    fill="#4A3326" stroke="#111111" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+
+  <!-- Dark Hair Curl Detail Lines -->
+  <g id="wig-details" fill="none" stroke="#261710" stroke-width="3.5" stroke-linecap="round">
+    <path d="M 400 402 Q 422 388 446 400" />
+    <path d="M 410 414 Q 428 404 442 414" />
+    <path d="M 524 412 Q 542 400 560 414" />
+    <path d="M 532 424 Q 546 416 556 426" />
+    <path d="M 316 448 Q 304 464 312 480" />
+    <path d="M 328 456 Q 320 466 326 478" />
+    <path d="M 278 506 Q 270 520 278 532" />
+    <path d="M 290 510 Q 284 520 290 528" />
+    <path d="M 272 578 Q 254 594 262 616 Q 268 630 282 626" />
+    <path d="M 276 594 Q 268 604 276 612" />
+    <path d="M 326 552 Q 336 572 318 588 Q 304 602 312 620" />
+    <path d="M 270 678 Q 282 692 274 706 Q 266 720 282 730" />
+    <path d="M 326 668 Q 340 686 326 702 Q 316 716 330 732" />
+    <path d="M 600 664 Q 590 680 600 694 Q 610 708 596 722" />
+    <path d="M 624 670 Q 634 686 624 702" />
+  </g>
+</svg>

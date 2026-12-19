@@ -1,0 +1,112 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 592" width="432" height="592">
+<defs>
+    <style>
+      .ink {
+        stroke: #111111;
+        stroke-width: 8px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .ink-thick {
+        stroke: #111111;
+        stroke-width: 9px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .ink-med {
+        stroke: #111111;
+        stroke-width: 7px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+<g id="slingshot">
+    <!-- Sturdy Giant Wooden Y-Frame (Planted Base + Forked Arms) -->
+    <path class="ink-thick" fill="#8B5A3C" d="
+      M 188 518
+      L 192 338
+      C 150 296 132 214 142 126
+      C 145 104 196 106 196 130
+      C 192 198 202 254 226 278
+      C 256 254 276 196 278 118
+      C 278 94 330 98 330 122
+      C 332 212 308 292 260 338
+      L 266 518
+      C 242 530 212 530 188 518 Z" />
+
+    <!-- Cel-Shaded Dark Wood Shadow (Right Side & Inner Fork Underside) -->
+    <path fill="#663E25" d="
+      M 236 524
+      L 234 328
+      C 286 286 308 210 306 112
+      L 330 122
+      C 332 212 308 292 260 338
+      L 266 518
+      C 256 523 246 525 236 524 Z" />
+    <path fill="#663E25" d="
+      M 176 120
+      C 174 192 184 252 212 282
+      L 226 278
+      C 202 254 192 198 196 130 Z" />
+
+    <!-- Cel-Shaded Light Wood Highlight (Left Outer Edge) -->
+    <path fill="#A87250" d="
+      M 152 124
+      C 144 206 160 282 204 328
+      L 202 516
+      L 188 518
+      L 192 338
+      C 150 296 132 214 142 126 Z" />
+
+    <!-- Top Cut-Wood Grain Rings on Both Fork Tips -->
+    <ellipse class="ink-med" fill="#C99A72" cx="169" cy="122" rx="26" ry="11" />
+    <ellipse class="ink-med" fill="#C99A72" cx="304" cy="114" rx="26" ry="11" />
+
+    <!-- Re-stroke Main Wooden Y-Frame Outline -->
+    <path class="ink-thick" fill="none" d="
+      M 188 518
+      L 192 338
+      C 150 296 132 214 142 126
+      C 145 104 196 106 196 130
+      C 192 198 202 254 226 278
+      C 256 254 276 196 278 118
+      C 278 94 330 98 330 122
+      C 332 212 308 292 260 338
+      L 266 518
+      C 242 530 212 530 188 518 Z" />
+
+    <!-- Wood Bark & Knot Details -->
+    <ellipse class="ink-med" fill="#522F1A" cx="226" cy="412" rx="11" ry="18" />
+    <path class="ink-med" fill="none" d="M 210 352 C 206 382 206 420 210 456" />
+    <path class="ink-med" fill="none" d="M 246 442 C 248 468 248 492 246 510" />
+
+    <!-- Rope Lashing Collars on Right Fork Tip -->
+    <rect class="ink-med" fill="#DFC690" x="274" y="150" width="60" height="18" rx="8" />
+    <rect class="ink-med" fill="#DFC690" x="272" y="168" width="62" height="18" rx="8" />
+
+    <!-- Rope Lashing Collars on Left Fork Tip -->
+    <rect class="ink-med" fill="#DFC690" x="136" y="158" width="62" height="18" rx="8" />
+    <rect class="ink-med" fill="#DFC690" x="138" y="176" width="62" height="18" rx="8" />
+
+    <!-- Planted Ground Turf/Earth Collar at Base of Slingshot -->
+    <path class="ink" fill="#5BB846" d="
+      M 154 522
+      C 154 502 182 496 202 506
+      C 218 492 246 492 260 508
+      C 280 498 304 506 302 524
+      C 300 538 264 544 228 544
+      C 192 544 154 538 154 522 Z" />
+    <path fill="#3F8C2E" d="
+      M 158 526 C 188 536 268 536 298 524
+      C 294 538 260 544 228 544 C 194 544 162 538 158 526 Z" />
+    <path class="ink" fill="none" d="
+      M 154 522
+      C 154 502 182 496 202 506
+      C 218 492 246 492 260 508
+      C 280 498 304 506 302 524
+      C 300 538 264 544 228 544
+      C 192 544 154 538 154 522 Z" />
+  </g>
+</svg>
+

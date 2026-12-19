@@ -1,0 +1,144 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs>
+    <style>
+      .ink {
+        stroke: #111111;
+        stroke-width: 8px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .ink-thick {
+        stroke: #111111;
+        stroke-width: 9px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .ink-med {
+        stroke: #111111;
+        stroke-width: 7px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .ink-apple {
+        stroke: #111111;
+        stroke-width: 6.5px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+
+    <!-- Reusable Shapely Cartoon Apple (Dual-lobed, top dimple, stem, leaf & cel shading) -->
+    <g id="shapely-apple">
+      <!-- Hanging Stem -->
+      <path class="ink-apple" fill="none" d="M 0 -17 C -1 -26, 3 -34, 7 -38" />
+      <!-- Cute Green Leaf -->
+      <path class="ink-apple" fill="#5BB846" d="M 2 -25 C 10 -34, 24 -33, 28 -23 C 20 -15, 8 -16, 2 -25 Z" />
+      <!-- Shapely Apple Body (#D93832) -->
+      <path class="ink-apple" fill="#D93832" d="
+        M 0 -16
+        C -9 -24, -25 -20, -27 -3
+        C -29 14, -17 26, -5 27
+        C -1 27, 0 23, 0 23
+        C 0 23, 1 27, 5 27
+        C 17 26, 29 14, 27 -3
+        C 25 -20, 9 -24, 0 -16 Z" />
+      <!-- Cel-Shaded Dark Red Underside (#9E1F1B) -->
+      <path fill="#9E1F1B" d="
+        M 21 -14
+        C 24 3, 14 19, 2 22
+        C -6 24, -15 21, -21 14
+        C -15 22, -9 27, -5 27
+        C -1 27, 0 23, 0 23
+        C 0 23, 1 27, 5 27
+        C 17 26, 29 14, 27 -3
+        C 26 -8, 24 -11, 21 -14 Z" />
+      <!-- Glossy Specular Highlights -->
+      <ellipse fill="#FF8A85" cx="-13" cy="-4" rx="5.5" ry="10" transform="rotate(22 -13 -4)" />
+      <ellipse fill="#FFFFFF" cx="-14" cy="-7" rx="2.5" ry="4.5" transform="rotate(22 -14 -7)" />
+      <!-- Re-stroke Apple Outline & Top Dimple -->
+      <path class="ink-apple" fill="none" d="
+        M 0 -16
+        C -9 -24, -25 -20, -27 -3
+        C -29 14, -17 26, -5 27
+        C -1 27, 0 23, 0 23
+        C 0 23, 1 27, 5 27
+        C 17 26, 29 14, 27 -3
+        C 25 -20, 9 -24, 0 -16 Z" />
+      <path class="ink-apple" fill="none" d="M -8 -15 C -3 -11, 3 -11, 8 -15" />
+    </g>
+  </defs>
+<g id="ground-path">
+    <!-- Warm Dirt Path Base Layer (y=700..900) -->
+    <path fill="#C4834E" d="M 0 700 L 1600 700 L 1600 900 L 0 900 Z" />
+
+    <!-- Lighter Sandy-Ochre Footpath Ribbon (Tileable: y=785..855 at both edges) -->
+    <path fill="#D99B66" d="
+      M 0 785
+      C 200 785, 340 772, 540 772
+      C 760 772, 920 796, 1140 796
+      C 1340 796, 1460 785, 1600 785
+      L 1600 855
+      C 1460 855, 1340 866, 1140 866
+      C 920 866, 760 842, 540 842
+      C 340 842, 200 855, 0 855 Z" />
+
+    <!-- Darker Earthen Bottom Border Band (y=868..900) -->
+    <path fill="#9E6234" d="
+      M 0 868
+      C 260 868, 520 858, 800 868
+      C 1080 878, 1340 868, 1600 868
+      L 1600 900 L 0 900 Z" />
+
+    <!-- Dark Soil Shadow Directly Under Grass Overhang -->
+    <path fill="#875027" d="M 0 735 L 1600 735 L 1600 762 L 0 762 Z" />
+
+    <!-- Flat Grassy Turf Strip (Top at y=700, Scalloped Overhang at y=746 at x=0 & x=1600) -->
+    <path fill="#4BB035" d="
+      M 0 700
+      L 1600 700
+      L 1600 746
+      C 1550 746, 1520 732, 1470 748
+      C 1420 762, 1370 734, 1320 746
+      C 1270 758, 1220 732, 1170 748
+      C 1120 764, 1070 734, 1010 746
+      C 950 758, 900 732, 840 748
+      C 780 764, 730 732, 670 746
+      C 610 760, 560 732, 500 748
+      C 440 764, 390 732, 330 746
+      C 270 760, 220 734, 160 748
+      C 100 762, 50 746, 0 746 Z" />
+
+    <!-- Crisp Bright Green Top Highlight Band Along y=700 -->
+    <path fill="#6CD452" d="M 0 700 L 1600 700 L 1600 714 L 0 714 Z" />
+
+    <!-- Top Flat Ground Ink Line & Bottom Grass Overhang Ink Line -->
+    <line class="ink-thick" x1="0" y1="700" x2="1600" y2="700" />
+    <path class="ink" fill="none" d="
+      M 1600 746
+      C 1550 746, 1520 732, 1470 748
+      C 1420 762, 1370 734, 1320 746
+      C 1270 758, 1220 732, 1170 748
+      C 1120 764, 1070 734, 1010 746
+      C 950 758, 900 732, 840 748
+      C 780 764, 730 732, 670 746
+      C 610 760, 560 732, 500 748
+      C 440 764, 390 732, 330 746
+      C 270 760, 220 734, 160 748
+      C 100 762, 50 746, 0 746" />
+
+    <!-- Small Grass Tufts Along the Grass Strip -->
+    <path class="ink-med" fill="none" d="M 140 700 L 132 682 M 146 700 L 154 684" />
+    <path class="ink-med" fill="none" d="M 620 700 L 612 683 M 626 700 L 634 684" />
+    <path class="ink-med" fill="none" d="M 940 700 L 932 682 M 946 700 L 954 685" />
+    <path class="ink-med" fill="none" d="M 1280 700 L 1272 683 M 1286 700 L 1294 684" />
+    <path class="ink-med" fill="none" d="M 1510 700 L 1502 684 M 1516 700 L 1524 683" />
+
+    <!-- Cartoon Pebbles Scattered Along the Dirt Path -->
+    <ellipse class="ink-med" fill="#A3704C" cx="195" cy="812" rx="22" ry="11" />
+    <ellipse class="ink-med" fill="#8C9298" cx="485" cy="836" rx="18" ry="9" />
+    <ellipse class="ink-med" fill="#A3704C" cx="522" cy="822" rx="11" ry="6" />
+    <ellipse class="ink-med" fill="#A3704C" cx="835" cy="798" rx="24" ry="11" />
+    <ellipse class="ink-med" fill="#8C9298" cx="1165" cy="832" rx="20" ry="10" />
+    <ellipse class="ink-med" fill="#A3704C" cx="1430" cy="806" rx="19" ry="9" />
+  </g>
+</svg>
