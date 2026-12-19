@@ -17,7 +17,18 @@
 - **Layered SVG & Illustrated Assets (`assets/`):**
   - Split SVG layers for live code-driven animation (`cauldron_base/flames/bubbles/wisps.svg`, `sky_hills.svg`, `ground_path.svg`, `apple_tree.svg`, `hooke_body.svg`, `thug_body.svg`, `chaloner_body.svg`, `pews_fg.svg`, `lord_newspaper.svg`, `newspaper_open.svg`, `sleeping_lord.svg`, `servant_teacups.svg`, `waiter_pudding.svg`, `waiter_empty.svg`, `photographer.svg`).
   - Matching editorial backgrounds (`study_bg.jpg`, `study_floor_bg.jpg`, `royal_stage_front_bg.jpg`, `london_bg.jpg`, `london_warehouse.jpg`) and crisp vector props (`scroll.svg`, `diary.svg`, `gold_book.svg`, `slingshot.svg`, `apple.svg`, `crate.svg`, `prism.svg`, `coin_bag.svg`, `bottle.svg`, `foam_hand.svg`).
-- **Audio (`src/engine/audio.js`):** Built-in Web Audio API cartoon & slapstick Foley synthesizer (`cameraShutter()`, `paperSnap()`, `paperScratch()`, `stampThud()`, `slipWhistle()`, `puddingSplat()`, `bonk()`, `twang()`, `bloop()`, `tiptoePluck()`), with pre-generated AI voice acting planned for dialogue.
+- **Audio (`src/engine/audio.js`):** Built-in Web Audio API cartoon & slapstick Foley synthesizer (`cameraShutter()`, `paperSnap()`, `paperScratch()`, `stampThud()`, `slipWhistle()`, `puddingSplat()`, `bonk()`, `twang()`, `bloop()`, `tiptoePluck()`, `waterPour()`), plus real cricket chirps (`assets/sfx/crickets.mp3`, trimmed to `1.85s`).
+- **Voice Acting (`assets/voice/`):** Full cast voices generated with `gemini-3.8-flash-lite-tts` / `gemini-3.8-flash-tts` using `speech_metadata` `style` annotations (`Fenrir` for Newton / The Warden, `Charon` for Chaloner, Leibniz & Royal Society Narrator, `Puck` for Left Lord). Includes voice-synced typewriter (`sfx.getVoiceProgress()`), snappy conversational pacing (`0.18s` post-clip hold), and expression-aware cartoon mouth flaps for Newton (including `trippy` & `angry`), Leibniz, and Chaloner (`src/engine/puppet.js`, `src/chapters/chapter5.js`).
+- **Music & Soundtrack (`assets/music/`):** Full looping **Kevin MacLeod** ([incompetech.com](https://incompetech.com), CC-BY 4.0) soundtrack with auto-ducking to `35%` under voice lines and punchline cutoffs (e.g., `spy_glass.mp3` stops dead before the crickets in Ch. 5):
+  - *Quirky Dog* (Title Screen)
+  - *Investigations* (Ch. 1)
+  - *Hidden Agenda* (Ch. 2)
+  - *Marty Gots a Plan* (Ch. 3)
+  - *Jaunty Gumption* (Ch. 4)
+  - *Spy Glass* (Ch. 5)
+  - *Pixel Peeker Polka - faster* (Ch. 6)
+  - *Fluffing a Duck* (Finale Credits)
+- **Settings & UI Polish:** Top-left `☰` in-game dropdown (master mute, auto-dialogue, home) + Title Screen Settings popover (**Sound** toggle, **Music** toggle, **Auto-Dialogue** toggle, **Reset Progress** with `confirm(...)` guard) + gold hollow-handle trophy SVGs (`#F4C542`).
 
 ---
 
@@ -96,4 +107,25 @@
 ### Finale: Standing on the Shoulders & Cast Reveal — `[PLAYABLE]` (`src/chapters/finale.js`)
 - **Single-Beat Cutscene (`royal_stage_front_bg.jpg`):** Newton stands behind the Royal Society podium while the full cast (**Tea Servant**, **Pudding Waiter**, **Hooke** with `diary.svg` covering his face, **Leibniz**, **Chaloner**, and **Thug**) listens. Silent Genshin-style letter-by-letter typewriter delivers *"If I have seen further, it is by standing on the shoulders of Giants..."*
 - **The Mercury Huff & Roast:** Newton's arm reaches behind his back (`throwAngle`) to pull out a bubbling green mercury vial, raises it to his nose (`*SNIFFFF*` + green vapors + `trippy` eyes), and then points straight at Hooke (`armPose: "point"`) while holding the vial: *"...and NOT hunchback shorties like you, HOOKE!!"*
-- **Cast Reveal Credits:** Cuts to an upbeat funky synth bassline with gold-framed `Luckiest Guy` cast cards (`Newton`, `Leibniz`, `Chaloner`, `Thug`), ending on **Robert Hooke's** card where sunglasses-wearing Newton photobombs the frame wearing a **giant red foam middle-finger hand** (`foam_hand.svg`) squarely obstructing Hooke's face → `THE END`.
+- **Cast Reveal Credits:** Cuts to *Fluffing a Duck* with gold-framed `Luckiest Guy` cast cards (`Newton` & `Leibniz` frozen portraits, `Chaloner`, `Thug`, **`Kevin MacLeod`** tribute card using `assets/kevin.svg`), ending on **Robert Hooke's** card where sunglasses-wearing Newton photobombs the frame wearing a **giant red foam middle-finger hand** (`foam_hand.svg`) squarely obstructing Hooke's face → `THE END`.
+
+---
+
+## 4. Achievements (`src/engine/progress.js`)
+
+Saved automatically in `localStorage` (`newton_progress_v1`).
+
+| ID | Title | Unlock Trigger |
+| :--- | :--- | :--- |
+| `ch1_sober` | Sober & Unemployed | Let delusion hit `0%` and go back to bed in Ch. 1. |
+| `ch1_boil` | 2060 Can Wait | Boil over the cauldron and ruin your notes in Ch. 1. |
+| `ch1_win` | Certified Alchemist | Successfully huff mercury and complete Ch. 1. |
+| `ch2_win` | 100% Original | Scribble out history's real authors and stamp the scroll in Ch. 2. |
+| `ch3_fail` | Unfortunate Focus | Let the photographer capture Hooke's face clearly in Ch. 3. |
+| `ch3_win` | Master of Sabotage | Ruin all three Royal Society portraits in Ch. 3. |
+| `ch4_fail` | Outrun by a Shortie | Let Robert Hooke escape with his diary in Ch. 4. |
+| `ch4_win` | Peer Review | Knock out Hooke and swipe his Physics diary in Ch. 4. |
+| `ch5_fail` | Beaten by Spoons | Get overwhelmed by 1696 London counterfeiters in Ch. 5. |
+| `ch5_win` | Vengeance, Politely | Tiptoe-return Chaloner's fake coin bag in Ch. 5. |
+| `ch6_win` | Totally Unbiased | Win the Calculus duel via Independent Committee in Ch. 6. |
+| `finale_win` | Standing on Giants | Deliver the speech and photobomb the Finale credits. |
