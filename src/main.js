@@ -76,7 +76,7 @@ const ui = {
     }
     if (opts.voice) {
       sfx.playVoice(opts.voice);
-    } else {
+    } else if (!opts.keepVoice) {
       sfx.stopVoice();
     }
     dialogueBox.classList.remove("hidden");

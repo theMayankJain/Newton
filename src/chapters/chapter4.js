@@ -516,6 +516,7 @@ export class Chapter4AppleIncident {
         this.ui.showDialogue("Hooke Escaped!", this.failReason, {
           manual: true,
           voice: isChaseFail ? "ch4_hooke_escape.wav" : undefined,
+          keepVoice: !isChaseFail,
         });
       progress.unlockAchievement("ch4_fail");
       }
