@@ -374,6 +374,7 @@ export class Chapter4AppleIncident {
       } else {
         // Hooke bolts to the right!
         sfx.playVoice("ch4_hooke_bolt.wav");
+        sfx.playMusic("jaunty_gumption.mp3", 0.22);
         this.ambushHookeX += dt * 420;
         if (this.ambushHookeX >= 680) {
           this.phase = "chase";
@@ -606,6 +607,7 @@ export class Chapter4AppleIncident {
         this.hookeX = 725;
         this.failReason = "Out of apples! Hooke got away!";
         sfx.scoreBad();
+        this.newtonExpr = "angry";
         this._addFloat(725, GROUND_Y - 150, "SEE YA, NERD!", "#F4C542");
         sfx.playVoice("ch4_hooke_nerd.wav");
         return;

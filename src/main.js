@@ -325,7 +325,11 @@ function switchChapter(key) {
   gameMenuWrap?.classList.remove("hidden");
   gameMenuDropdown?.classList.add("hidden");
   chapter = new CHAPTERS[key](ui, () => advanceFrom(key));
-  sfx.playMusic(CHAPTER_MUSIC[key], key === "ch5" ? 0.2 : 0.22);
+  if (key === "ch4") {
+    sfx.stopMusic();
+  } else {
+    sfx.playMusic(CHAPTER_MUSIC[key], key === "ch5" ? 0.2 : 0.22);
+  }
   chButtons.forEach((b) => b.classList.toggle("active", b.dataset.ch === key));
 }
 
