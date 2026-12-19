@@ -39,6 +39,8 @@ const settingsBtn = document.getElementById("settings-btn");
 const settingsPopover = document.getElementById("settings-popover");
 const settingsSoundBtn = document.getElementById("settings-sound-btn");
 const settingsSoundVal = document.getElementById("settings-sound-val");
+const settingsMusicBtn = document.getElementById("settings-music-btn");
+const settingsMusicVal = document.getElementById("settings-music-val");
 const settingsAutoBtn = document.getElementById("settings-auto-btn");
 const settingsAutoVal = document.getElementById("settings-auto-val");
 const chButtons = document.querySelectorAll(".ch-btn");
@@ -122,7 +124,7 @@ const trophiesGrid = document.getElementById("trophies-grid");
 const resetProgressBtn = document.getElementById("reset-progress-btn");
 let achToastTimer = null;
 
-const SVG_TROPHY = `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#111111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>`;
+const SVG_TROPHY = `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#111111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22h10c0-1.76-.85-3.25-2.03-3.79-.5-.23-.97-.66-.97-1.21v-2.34" fill="#F4C542"/><path d="M4 22h16"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" fill="#F4C542"/></svg>`;
 const SVG_LOCK = `<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#111111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:4px;"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>`;
 const SVG_CHECK = `<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#145a32" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:4px;"><polyline points="20 6 9 17 4 12"/></svg>`;
 
@@ -441,6 +443,7 @@ const ICON_AUTO_OFF = `<svg viewBox="0 0 24 24" width="16" height="16" fill="non
 function syncSettingsUI() {
   muteBtn.innerHTML = sfx.muted ? ICON_SOUND_OFF : ICON_SOUND_ON;
   if (settingsSoundVal) settingsSoundVal.textContent = sfx.muted ? "OFF" : "ON";
+  if (settingsMusicVal) settingsMusicVal.textContent = sfx.musicMuted ? "OFF" : "ON";
   if (autoBtn) {
     autoBtn.innerHTML = autoDialogue ? ICON_AUTO_ON : ICON_AUTO_OFF;
     autoBtn.title = autoDialogue ? "Auto-Dialogue: On" : "Auto-Dialogue: Off";
@@ -469,6 +472,11 @@ function toggleAutoDialogue() {
 muteBtn.addEventListener("click", toggleSound);
 autoBtn?.addEventListener("click", toggleAutoDialogue);
 settingsSoundBtn?.addEventListener("click", toggleSound);
+settingsMusicBtn?.addEventListener("click", () => {
+  sfx.unlock();
+  sfx.toggleMusicMute();
+  syncSettingsUI();
+});
 settingsAutoBtn?.addEventListener("click", toggleAutoDialogue);
 settingsBtn?.addEventListener("click", () => {
   sfx.unlock();

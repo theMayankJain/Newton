@@ -162,14 +162,7 @@ export class FinaleCredits {
         }
       }
     } else if (this.phase === "credits") {
-      // Upbeat funky bassline pulse during cast reveal
-      this.funkyAcc += dt;
-      if (this.funkyAcc >= 0.24) {
-        this.funkyAcc -= 0.24;
-        const bass = [196, 233, 261, 293, 261, 233, 196, 174];
-        sfx._tone?.(bass[this.funkyStep % bass.length], bass[this.funkyStep % bass.length], 0.14, "triangle", 0.11);
-        this.funkyStep++;
-      }
+      // Fluffing a Duck plays via main music engine; keep card-change ding!
 
       this.creditTimer += dt;
       const cardDur = this.creditIdx === CAST_CARDS.length - 1 ? 3.8 : 2.8;

@@ -5,6 +5,7 @@ class SoundEngine {
   constructor() {
     this.ctx = null;
     this.muted = false;
+    this.musicMuted = localStorage.getItem("newton_music_muted") === "true";
   }
 
   unlock() {
@@ -22,6 +23,13 @@ class SoundEngine {
     if (this.muted) this.stopVoice();
     this._applyMusicVol();
     return this.muted;
+  }
+
+  toggleMusicMute() {
+    this.musicMuted = !this.musicMuted;
+    localStorage.setItem("newton_music_muted", String(this.musicMuted));
+    this._applyMusicVol();
+    return this.musicMuted;
   }
 
   _tone(freqStart, freqEnd, duration, type = "square", volume = 0.16, delay = 0) {
@@ -321,7 +329,7 @@ class SoundEngine {
 
   _applyMusicVol() {
     if (!this._musicAudio) return;
-    if (this.muted) {
+    if (this.muted || this.musicMuted) {
       this._musicAudio.volume = 0;
     } else {
       const base = this._musicBaseVol ?? 0.22;
