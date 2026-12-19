@@ -20,7 +20,10 @@ class SoundEngine {
 
   toggleMute() {
     this.muted = !this.muted;
-    if (this.muted) this.stopVoice();
+    if (this.muted) {
+      this.stopVoice();
+      this.stopAmbience();
+    }
     this._applyMusicVol();
     return this.muted;
   }
@@ -365,6 +368,34 @@ class SoundEngine {
         try { a.pause(); a.currentTime = 0; } catch {}
       }
     }, 1850);
+  }
+
+  playAmbience(filename, volume = 0.35) {
+    if (this._ambienceFile === filename && this._ambienceAudio) {
+      this._ambienceBaseVol = volume;
+      if (!this.muted && this._ambienceAudio.paused) {
+        this._ambienceAudio.play().catch(() => {});
+      }
+      return;
+    }
+    this.stopAmbience();
+    if (!filename || this.muted) return;
+    const a = new Audio(`assets/sfx/${filename}`);
+    a.loop = true;
+    a.volume = volume;
+    this._ambienceAudio = a;
+    a.play().catch(() => {});
+  }
+
+  stopAmbience() {
+    if (this._ambienceAudio) {
+      try {
+        this._ambienceAudio.pause();
+        this._ambienceAudio.currentTime = 0;
+      } catch {}
+      this._ambienceAudio = null;
+      this._ambienceFile = null;
+    }
   }
 
   waterPour() {

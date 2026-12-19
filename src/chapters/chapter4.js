@@ -119,6 +119,8 @@ export class Chapter4AppleIncident {
     this.endDialogueShown = false;
 
     sfx.speakBlip(235);
+    sfx.stopMusic();
+    sfx.playAmbience("birds.mp3", 0.35);
     this.ui.showDialogue("Newton", "Ugh... Robert Hooke! Stealing all the spotlight... I hate that guy.", { voice: "ch4_intro.wav" });
   }
 
@@ -185,10 +187,12 @@ export class Chapter4AppleIncident {
       return true;
     }
     if (this.phase === "fail") {
+      sfx.stopAmbience();
       this.reset();
       return true;
     }
     if (this.phase === "win") {
+      sfx.stopAmbience();
       if (!this.endDialogueShown) return true;
       if (this.onNextChapter) {
         this.onNextChapter();
@@ -373,6 +377,7 @@ export class Chapter4AppleIncident {
         }
       } else {
         // Hooke bolts to the right!
+        sfx.stopAmbience();
         sfx.playVoice("ch4_hooke_bolt.wav");
         sfx.playMusic("jaunty_gumption.mp3", 0.22);
         this.ambushHookeX += dt * 420;
