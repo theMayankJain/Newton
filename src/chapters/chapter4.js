@@ -373,6 +373,7 @@ export class Chapter4AppleIncident {
         }
       } else {
         // Hooke bolts to the right!
+        sfx.playVoice("ch4_hooke_bolt.wav");
         this.ambushHookeX += dt * 420;
         if (this.ambushHookeX >= 680) {
           this.phase = "chase";
@@ -511,7 +512,7 @@ export class Chapter4AppleIncident {
       this.hookeY = Math.min(GROUND_Y, this.hookeY + this.hookeVy * dt);
       if (this.hookeX > W + 90) {
         this.phase = "fail";
-        this.ui.showDialogue("Hooke Escaped!", this.failReason, { manual: true });
+        this.ui.showDialogue("Hooke Escaped!", this.failReason, { manual: true, voice: "ch4_hooke_escape.wav" });
       progress.unlockAchievement("ch4_fail");
       }
       return;
