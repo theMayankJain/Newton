@@ -434,11 +434,18 @@ export function drawPuppet(ctx, opts) {
   } else {
     const armBounce = chilling ? 0 : Math.sin(time * 7) * 14;
     ctx.translate(0, armBounce * 0.4);
+    ctx.save();
+    ctx.translate(18, 0);
     ctx.stroke(PATHS.leftArm);
     ctx.fillStyle = outline;
     ctx.fill(PATHS.leftHand);
+    ctx.restore();
+    ctx.save();
+    ctx.translate(-12, 0);
     ctx.stroke(PATHS.rightArm);
+    ctx.fillStyle = outline;
     ctx.fill(PATHS.rightHand);
+    ctx.restore();
   }
   ctx.restore();
 
