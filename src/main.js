@@ -365,6 +365,7 @@ trophiesBtn?.addEventListener("click", () => {
 trophiesCloseBtn?.addEventListener("click", () => trophiesModal?.classList.add("hidden"));
 resetProgressBtn?.addEventListener("click", () => {
   sfx.unlock();
+  if (!confirm("Wipe all chapter progress and achievements?")) return;
   progress.reset();
   syncChapterButtons();
   settingsPopover?.classList.add("hidden");

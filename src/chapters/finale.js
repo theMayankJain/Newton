@@ -37,6 +37,8 @@ export class FinaleCredits {
     this.waiterImg.src = "assets/waiter_pudding.svg";
     this.foamHandImg = new Image();
     this.foamHandImg.src = "assets/foam_hand.svg";
+    this.kevinImg = new Image();
+    this.kevinImg.src = "assets/kevin.svg";
 
     this.reset();
   }
@@ -383,14 +385,8 @@ export class FinaleCredits {
       ctx.drawImage(this.chalonerImg, W / 2 - 86, fy + 24, 172, 232);
     } else if (card.key === "thug" && this.thugImg.complete) {
       ctx.drawImage(this.thugImg, W / 2 - 86, fy + 24, 172, 232);
-    } else if (card.key === "kevin") {
-      ctx.fillStyle = "#111111";
-      ctx.font = 'bold 124px "Luckiest Guy", sans-serif';
-      ctx.textAlign = "center";
-      ctx.fillText("♪", W / 2, fy + 168);
-      ctx.font = '700 22px "Comic Neue", sans-serif';
-      ctx.fillStyle = "#514E6E";
-      ctx.fillText("incompetech.com", W / 2, fy + 224);
+    } else if (card.key === "kevin" && this.kevinImg.complete) {
+      ctx.drawImage(this.kevinImg, W / 2 - 86, fy + 24, 172, 232);
     } else if (card.key === "hooke" && this.hookeImg.complete) {
       // Static framed portrait: Hooke on right, Newton photobombing on left wearing foam hand over Hooke's face!
       ctx.drawImage(this.hookeImg, W / 2 - 64, fy + 28, 166, 224);
