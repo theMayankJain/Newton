@@ -10,6 +10,7 @@ const CAST_CARDS = [
   { name: "GOTTFRIED LEIBNIZ", role: "Totally Lost Fair & Square", key: "leibniz" },
   { name: "WILLIAM CHALONER", role: "Just Painted Spoons, Mate", key: "chaloner" },
   { name: "LONDON THUG", role: "Underpaid Henchman", key: "thug" },
+  { name: "KEVIN MACLEOD", role: "Music — Legend of the Internet", key: "kevin" },
   { name: "ROBERT HOOKE", role: "Censored for Public Safety", key: "hooke" },
 ];
 
@@ -389,6 +390,14 @@ export class FinaleCredits {
       ctx.drawImage(this.chalonerImg, W / 2 - 86, fy + 24, 172, 232);
     } else if (card.key === "thug" && this.thugImg.complete) {
       ctx.drawImage(this.thugImg, W / 2 - 86, fy + 24, 172, 232);
+    } else if (card.key === "kevin") {
+      ctx.fillStyle = "#111111";
+      ctx.font = 'bold 124px "Luckiest Guy", sans-serif';
+      ctx.textAlign = "center";
+      ctx.fillText("♪", W / 2, fy + 168);
+      ctx.font = '700 22px "Comic Neue", sans-serif';
+      ctx.fillStyle = "#514E6E";
+      ctx.fillText("incompetech.com", W / 2, fy + 224);
     } else if (card.key === "hooke" && this.hookeImg.complete) {
       // Static framed portrait: Hooke on right, Newton photobombing on left wearing foam hand over Hooke's face!
       ctx.drawImage(this.hookeImg, W / 2 - 64, fy + 28, 166, 224);

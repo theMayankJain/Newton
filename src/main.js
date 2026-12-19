@@ -170,7 +170,7 @@ let inMenu = true;
 let chapter = new CHAPTERS.ch1(ui, () => {});
 
 const titleAssets = {
-  newton: Object.assign(new Image(), { src: "assets/title_newton.svg" }),
+  newton: Object.assign(new Image(), { src: "assets/title_newton.svg?v=3" }),
   hooke: Object.assign(new Image(), { src: "assets/hooke.svg" }),
   chaloner: Object.assign(new Image(), { src: "assets/title_chaloner.svg" }),
   thug: Object.assign(new Image(), { src: "assets/thug.svg" }),
@@ -281,10 +281,22 @@ const playBtn = document.getElementById("play-btn");
 const chaptersToggleBtn = document.getElementById("chapters-toggle-btn");
 const chapterSelectGrid = document.getElementById("chapter-select-grid");
 
+const CHAPTER_MUSIC = {
+  menu: "quirky_dog.mp3",
+  ch1: "investigations.mp3",
+  ch2: "hidden_agenda.mp3",
+  ch3: "marty_gots_a_plan.mp3",
+  ch4: "jaunty_gumption.mp3",
+  ch5: "spy_glass.mp3",
+  ch6: "pixel_peeker_polka.mp3",
+  finale: "fluffing_a_duck.mp3",
+};
+
 function showMainMenu() {
   inMenu = true;
   ui.hideDialogue();
   ui.hideBanner();
+  sfx.playMusic(CHAPTER_MUSIC.menu, 0.22);
   syncChapterButtons();
   mainMenuEl.classList.remove("hidden");
   gameMenuWrap?.classList.add("hidden");
@@ -311,6 +323,7 @@ function switchChapter(key) {
   gameMenuWrap?.classList.remove("hidden");
   gameMenuDropdown?.classList.add("hidden");
   chapter = new CHAPTERS[key](ui, () => advanceFrom(key));
+  sfx.playMusic(CHAPTER_MUSIC[key], key === "ch5" ? 0.2 : 0.22);
   chButtons.forEach((b) => b.classList.toggle("active", b.dataset.ch === key));
 }
 
@@ -463,6 +476,15 @@ settingsBtn?.addEventListener("click", () => {
 });
 syncSettingsUI();
 
+window.addEventListener(
+  "pointerdown",
+  () => {
+    sfx.unlock();
+    if (inMenu) sfx.playMusic(CHAPTER_MUSIC.menu, 0.22);
+  },
+  { once: true }
+);
+
 let lastTime = performance.now();
 function loop(now) {
   const dt = Math.min(0.05, (now - lastTime) / 1000);
@@ -489,7 +511,7 @@ function loop(now) {
           dlgState.chars = dlgState.fullText.length;
           dialogueText.textContent = dlgState.fullText;
         } else {
-          dlgState.acc += dt * 36;
+          dlgState.acc += dt * (dlgState.voiced ? 14 : 36);
           const next = Math.min(dlgState.fullText.length, Math.floor(dlgState.acc));
           if (next > dlgState.chars) {
             dlgState.chars = next;

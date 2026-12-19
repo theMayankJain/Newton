@@ -19,6 +19,8 @@ class SoundEngine {
 
   toggleMute() {
     this.muted = !this.muted;
+    if (this.muted) this.stopVoice();
+    this._applyMusicVol();
     return this.muted;
   }
 
@@ -250,6 +252,7 @@ class SoundEngine {
       if (opts.onEnded) opts.onEnded();
       return null;
     }
+    this._duckMusic(true);
     const audio = new Audio(`assets/voice/${filename}`);
     audio.volume = opts.volume ?? 0.95;
     this._activeVoice = audio;
@@ -258,6 +261,7 @@ class SoundEngine {
       if (this._activeVoice === audio) {
         this._activeVoice = null;
         this._activeVoiceName = null;
+        this._duckMusic(false);
       }
       if (opts.onEnded) opts.onEnded();
     };
@@ -274,6 +278,54 @@ class SoundEngine {
         this._activeVoice.currentTime = 0;
       } catch {}
       this._activeVoice = null;
+      this._activeVoiceName = null;
+    }
+    this._duckMusic(false);
+  }
+
+  playMusic(filename, volume = 0.22) {
+    if (this._musicFile === filename && this._musicAudio) {
+      this._musicBaseVol = volume;
+      this._applyMusicVol();
+      if (!this.muted && this._musicAudio.paused) {
+        this._musicAudio.play().catch(() => {});
+      }
+      return;
+    }
+    this.stopMusic();
+    if (!filename) return;
+    const a = new Audio(`assets/music/${filename}`);
+    a.loop = true;
+    this._musicAudio = a;
+    this._musicFile = filename;
+    this._musicBaseVol = volume;
+    this._applyMusicVol();
+    if (!this.muted) a.play().catch(() => {});
+  }
+
+  stopMusic() {
+    if (this._musicAudio) {
+      try {
+        this._musicAudio.pause();
+        this._musicAudio.currentTime = 0;
+      } catch {}
+      this._musicAudio = null;
+      this._musicFile = null;
+    }
+  }
+
+  _duckMusic(ducked) {
+    this._musicDucked = Boolean(ducked);
+    this._applyMusicVol();
+  }
+
+  _applyMusicVol() {
+    if (!this._musicAudio) return;
+    if (this.muted) {
+      this._musicAudio.volume = 0;
+    } else {
+      const base = this._musicBaseVol ?? 0.22;
+      this._musicAudio.volume = this._musicDucked ? base * 0.35 : base;
     }
   }
 

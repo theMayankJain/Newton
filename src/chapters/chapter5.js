@@ -279,6 +279,7 @@ export class Chapter5MintVigilante {
         this.ui.hideDialogue();
         this.phase = "reveal_silence";
         this.silenceTimer = 2.6; // 3-second deadpan silence!
+        sfx.stopMusic();
         sfx.crickets();
         return true;
       }
