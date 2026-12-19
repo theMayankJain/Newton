@@ -602,6 +602,7 @@ export class Chapter4AppleIncident {
         this.failReason = "Out of apples! Hooke got away!";
         sfx.scoreBad();
         this._addFloat(725, GROUND_Y - 150, "SEE YA, NERD!", "#F4C542");
+        sfx.playVoice("ch4_hooke_nerd.wav");
         return;
       }
 
