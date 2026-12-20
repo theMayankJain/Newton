@@ -298,6 +298,7 @@ function showMainMenu() {
   inMenu = true;
   ui.hideDialogue();
   ui.hideBanner();
+  sfx.stopAmbience();
   sfx.playMusic(CHAPTER_MUSIC.menu, 0.22);
   syncChapterButtons();
   mainMenuEl.classList.remove("hidden");
@@ -325,6 +326,7 @@ function switchChapter(key) {
   gameMenuWrap?.classList.remove("hidden");
   gameMenuDropdown?.classList.add("hidden");
   chapter = new CHAPTERS[key](ui, () => advanceFrom(key));
+  sfx.stopAmbience();
   if (key === "ch4") {
     sfx.stopMusic();
   } else {
