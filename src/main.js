@@ -184,12 +184,12 @@ const titleAssets = {
 };
 
 function renderTitleScreen(t) {
-  ctx.fillStyle = "#F9F4E6";
+  ctx.fillStyle = "#CFE6F5";
   ctx.fillRect(0, 0, LOGICAL_W, LOGICAL_H);
 
   ctx.save();
   ctx.translate(LOGICAL_W / 2, LOGICAL_H / 2 + 10);
-  ctx.fillStyle = "rgba(244, 197, 66, 0.16)";
+  ctx.fillStyle = "rgba(228, 242, 252, 0.72)";
   for (let i = 0; i < 12; i++) {
     ctx.rotate((Math.PI * 2) / 12);
     ctx.beginPath();
