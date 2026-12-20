@@ -693,6 +693,7 @@ export function drawPuppet(ctx, opts) {
                   !activeVoice.includes("verdict") &&
                   !activeVoice.includes("fail") &&
                   !activeVoice.includes("lord_thanks") &&
+                  !activeVoice.includes("hooke") &&
                   activeVoice !== "ch5_reveal_1.wav" &&
                   activeVoice !== "ch5_reveal_3.wav" &&
                   activeVoice !== "ch5_reveal_5.wav")
