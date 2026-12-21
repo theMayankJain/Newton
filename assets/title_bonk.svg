@@ -1,0 +1,14 @@
+<svg viewBox="0 0 864 1184" width="864" height="1184" xmlns="http://www.w3.org/2000/svg">
+  <!-- Impact / Motion Lines -->
+  <g fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round">
+    <path d="M 380 245 L 340 222" />
+    <path d="M 388 212 L 318 118" />
+    <path d="M 405 195 L 378 145" />
+    <path d="M 442 192 L 452 168" />
+  </g>
+
+  <!-- "BONK!" Comic Text -->
+  <g transform="translate(550, 210) rotate(-16)" fill="#111111" font-family="'Comic Sans MS', 'Chalkboard SE', 'Marker Felt', sans-serif" font-weight="bold" font-size="56">
+    <text x="0" y="0">BONK!</text>
+  </g>
+</svg>

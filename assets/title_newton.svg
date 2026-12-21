@@ -1,4 +1,4 @@
-<svg viewBox="0 0 864 1184" width="864" height="1184" xmlns="http://www.w3.org/2000/svg">
+﻿<svg viewBox="0 0 864 1184" width="864" height="1184" xmlns="http://www.w3.org/2000/svg">
   <!-- Ground Shadow Lines -->
   <g stroke="#111111" stroke-width="4" stroke-linecap="round">
     <line x1="220" y1="1102" x2="290" y2="1095" />
@@ -77,28 +77,5 @@
     <path d="M 295 595 Q 308 612 295 628 Q 285 642 298 658" />
     <path d="M 565 590 Q 555 605 565 618 Q 575 632 562 645" />
     <path d="M 588 595 Q 598 610 588 625" />
-  </g>
-
-  <!-- Red Apple (Bonking Head) -->
-  <g stroke="#111111" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M 465 225 C 440 205, 405 225, 408 265 C 410 302, 442 325, 465 322 C 488 325, 520 302, 522 265 C 525 225, 490 205, 465 225 Z" fill="#D93832" stroke-width="8" />
-    <path d="M 426 245 Q 422 260 426 272" fill="none" stroke="#F48A84" stroke-width="5" />
-    <path d="M 452 232 Q 465 240 478 232" fill="none" stroke-width="5" />
-    <path d="M 465 234 Q 468 212 482 202 L 490 208 Q 478 218 472 234 Z" fill="#6D4C3D" stroke-width="5" />
-    <path d="M 480 222 C 495 208, 522 212, 535 224 C 518 236, 495 236, 480 222 Z" fill="#559E44" stroke-width="6" />
-    <path d="M 485 222 L 518 223" fill="none" stroke-width="3" />
-  </g>
-
-  <!-- Impact / Motion Lines -->
-  <g fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round">
-    <path d="M 380 245 L 340 222" />
-    <path d="M 388 212 L 318 118" />
-    <path d="M 405 195 L 378 145" />
-    <path d="M 442 192 L 452 168" />
-  </g>
-
-  <!-- "BONK!" Comic Text -->
-  <g transform="translate(550, 210) rotate(-16)" fill="#111111" font-family="'Comic Sans MS', 'Chalkboard SE', 'Marker Felt', sans-serif" font-weight="bold" font-size="56">
-    <text x="0" y="0">BONK!</text>
   </g>
 </svg>

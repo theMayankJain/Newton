@@ -172,7 +172,9 @@ let inMenu = true;
 let chapter = new CHAPTERS.ch1(ui, () => {});
 
 const titleAssets = {
-  newton: Object.assign(new Image(), { src: "assets/title_newton.svg?v=3" }),
+  newton: Object.assign(new Image(), { src: "assets/title_newton.svg?v=4" }),
+  newtonApple: Object.assign(new Image(), { src: "assets/title_apple.svg" }),
+  newtonBonk: Object.assign(new Image(), { src: "assets/title_bonk.svg" }),
   hooke: Object.assign(new Image(), { src: "assets/hooke.svg" }),
   chaloner: Object.assign(new Image(), { src: "assets/title_chaloner.svg" }),
   thug: Object.assign(new Image(), { src: "assets/thug.svg" }),
@@ -254,9 +256,73 @@ function renderTitleScreen(t) {
     }
   }
 
-  // Big Center BONK! Newton + Gold Recipe for Dummies + Glass Prism
+  // Big Center BONK! Newton (animated bob + falling apple bonk loop)
+  const nW = 280;
+  const nH = 384;
+  const nX = LOGICAL_W / 2 - nW / 2;
+  const nY = 78;
+  const cycle = t % 3.4;
+  const impactAt = 1.45;
+  let bobY = Math.sin(t * 1.8) * 2.5;
+  let squashX = 1;
+  let squashY = 1;
+
+  if (cycle >= impactAt && cycle < impactAt + 0.45) {
+    const k = (cycle - impactAt) / 0.45;
+    const bounce = Math.sin(k * Math.PI) * Math.exp(-k * 3.2);
+    bobY += bounce * 10;
+    squashX = 1 + bounce * 0.045;
+    squashY = 1 - bounce * 0.045;
+  }
+
   if (titleAssets.newton.complete && titleAssets.newton.naturalWidth > 0) {
-    ctx.drawImage(titleAssets.newton, LOGICAL_W / 2 - 140, 78, 280, 384);
+    ctx.save();
+    ctx.translate(nX + nW / 2, nY + nH);
+    ctx.scale(squashX, squashY);
+    ctx.drawImage(titleAssets.newton, -nW / 2, -nH + bobY, nW, nH);
+    ctx.restore();
+  }
+
+  // Animated falling apple & BONK! pop
+  if (titleAssets.newtonApple.complete && titleAssets.newtonApple.naturalWidth > 0) {
+    if (cycle >= 1.0 && cycle < impactAt) {
+      const p = (cycle - 1.0) / (impactAt - 1.0);
+      const dropY = -190 * (1 - p * p);
+      ctx.drawImage(titleAssets.newtonApple, nX, nY + bobY + dropY, nW, nH);
+    } else if (cycle >= impactAt && cycle < 2.25) {
+      const p = (cycle - impactAt) / (2.25 - impactAt);
+      const bounceX = p * 56;
+      const bounceY = -Math.sin(p * Math.PI) * 58 + p * p * 120;
+      const rot = p * 1.8;
+      const alpha = p > 0.72 ? Math.max(0, 1 - (p - 0.72) / 0.28) : 1;
+      const ax = nX + nW * (465 / 864);
+      const ay = nY + nH * (270 / 1184);
+      ctx.save();
+      ctx.globalAlpha = alpha;
+      ctx.translate(ax + bounceX, ay + bobY + bounceY);
+      ctx.rotate(rot);
+      ctx.drawImage(titleAssets.newtonApple, -nW * (465 / 864), -nH * (270 / 1184), nW, nH);
+      ctx.restore();
+    }
+  }
+
+  if (
+    titleAssets.newtonBonk.complete &&
+    titleAssets.newtonBonk.naturalWidth > 0 &&
+    cycle >= impactAt &&
+    cycle < 2.3
+  ) {
+    const p = (cycle - impactAt) / (2.3 - impactAt);
+    const pop = p < 0.14 ? 0.6 + (p / 0.14) * 0.52 : p < 0.28 ? 1.12 - ((p - 0.14) / 0.14) * 0.12 : 1;
+    const alpha = p > 0.68 ? Math.max(0, 1 - (p - 0.68) / 0.32) : 1;
+    const bx = nX + nW * (520 / 864);
+    const by = nY + nH * (205 / 1184);
+    ctx.save();
+    ctx.globalAlpha = alpha;
+    ctx.translate(bx, by + bobY);
+    ctx.scale(pop, pop);
+    ctx.drawImage(titleAssets.newtonBonk, -nW * (520 / 864), -nH * (205 / 1184), nW, nH);
+    ctx.restore();
   }
   if (titleAssets.prism.complete && titleAssets.prism.naturalWidth > 0) {
     ctx.save();
@@ -446,6 +512,44 @@ const ICON_SOUND_ON = `<svg viewBox="0 0 24 24" width="16" height="16" fill="non
 const ICON_SOUND_OFF = `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#111111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>`;
 const ICON_AUTO_ON = `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#111111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>`;
 const ICON_AUTO_OFF = `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#111111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>`;
+const ICON_FS_ENTER = `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#111111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>`;
+const ICON_FS_EXIT = `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#111111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v3a2 2 0 0 1-2 2H3m18 0h-3a2 2 0 0 1-2-2V3m0 18v-3a2 2 0 0 1 2-2h3M3 16h3a2 2 0 0 1 2 2v3"/></svg>`;
+
+const fullscreenBtn = document.getElementById("fullscreen-btn");
+const settingsFullscreenBtn = document.getElementById("settings-fullscreen-btn");
+const settingsFullscreenVal = document.getElementById("settings-fullscreen-val");
+const canFullscreen = Boolean(
+  document.fullscreenEnabled || document.documentElement.requestFullscreen
+);
+
+function syncFullscreenUI() {
+  const isFs = Boolean(document.fullscreenElement);
+  if (!canFullscreen) {
+    fullscreenBtn?.classList.add("hidden");
+    settingsFullscreenBtn?.classList.add("hidden");
+    return;
+  }
+  if (fullscreenBtn) {
+    fullscreenBtn.innerHTML = isFs ? ICON_FS_EXIT : ICON_FS_ENTER;
+    fullscreenBtn.title = isFs ? "Exit Fullscreen" : "Enter Fullscreen";
+  }
+  if (settingsFullscreenVal) settingsFullscreenVal.textContent = isFs ? "ON" : "OFF";
+}
+
+function toggleFullscreen() {
+  if (!canFullscreen) return;
+  sfx.unlock();
+  if (document.fullscreenElement) {
+    document.exitFullscreen?.().catch(() => {});
+  } else {
+    document.documentElement.requestFullscreen?.().catch(() => {});
+  }
+}
+
+fullscreenBtn?.addEventListener("click", toggleFullscreen);
+settingsFullscreenBtn?.addEventListener("click", toggleFullscreen);
+document.addEventListener("fullscreenchange", syncFullscreenUI);
+syncFullscreenUI();
 
 function syncSettingsUI() {
   muteBtn.innerHTML = sfx.muted ? ICON_SOUND_OFF : ICON_SOUND_ON;
