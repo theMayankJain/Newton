@@ -18,7 +18,7 @@ Play through Sir Isaac Newton's life across **6 chapters + a Finale**—not as a
 ---
 
 ## Features
-- **Full Voice Acting (`assets/voice/`):** Pre-generated cast voices (Newton / The Warden, Chaloner, Leibniz, Royal Society Narrator, Left Lord, Hooke) generated with `gemini-3.8-flash-lite-tts` / `gemini-3.8-flash-tts` using `speech_metadata` `style` annotations.
+- **Full Voice Acting (`assets/voice/`):** Pre-generated cast voices (Newton / The Warden, Chaloner, Leibniz, Royal Society Narrator, Left Lord, Hooke).
 - **Voice-Synced Typewriter & Talking Mouth Flaps:** Dialogue text reveals in sync with audio progress, and Newton, Leibniz, and Chaloner feature expression-aware cartoon mouth flaps (`src/engine/puppet.js`, `src/chapters/chapter5.js`).
 - **Full Soundtrack & Auto-Ducking (`assets/music/`):** Looping chapter music that ducks to 35% volume under voice lines and cuts dead before punchlines.
 - **SFX & Ambience (`src/engine/audio.js` & `assets/sfx/`):** Synthesized Web Audio cartoon Foley plus real cricket chirps (`assets/sfx/crickets.mp3`) and morning birds ambience (`assets/sfx/birds.mp3`) for Chapter 4's intro.
