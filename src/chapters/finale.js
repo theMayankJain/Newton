@@ -145,7 +145,7 @@ export class FinaleCredits {
       }
       if (this.phaseTimer >= 3.1) {
         this.phase = "roast";
-        sfx.playVoice("finale_roast.wav");
+        sfx.playVoice("finale_roast.wav?v=2");
         this.phaseTimer = 0;
         this.roastDoneTime = 0;
         this.hookeShake = 10;
