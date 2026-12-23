@@ -150,7 +150,7 @@ export class FinaleCredits {
         this.roastDoneTime = 0;
         this.hookeShake = 10;
         sfx.puddingSplat();
-        this._setSpeech("Isaac Newton", "...and NOT hunchback shorties like you, HOOKE!!");
+        this._setSpeech("Isaac Newton", "...and NOT hunchback shorties like you HOOKE!!");
       }
     } else if (this.phase === "roast") {
       if (!sfx.isVoicePlaying() && this.phaseTimer >= 0.4) {
