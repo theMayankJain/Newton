@@ -61,6 +61,8 @@ export class Chapter6CalculusDuel {
     this.riggedCutsceneTimer = 0;
     this.riggedElapsed = 0;
     this.stampScale = 0;
+    this.stampShown = false;
+    this.stampTimer = 0;
 
     this._showIntroLine();
   }
@@ -191,7 +193,18 @@ export class Chapter6CalculusDuel {
 
     if (this.phase === "intro") return;
     if (this.phase === "win") {
-      this.stampScale += (1 - this.stampScale) * Math.min(1, dt * 14);
+      if (!this.stampShown) {
+        this.stampTimer -= dt;
+        if (this.stampTimer <= 0) {
+          this.stampShown = true;
+          this.stampScale = 2.6;
+          this.shake = 16;
+          sfx.stampThud();
+          sfx.victory(0.24);
+        }
+      } else {
+        this.stampScale += (1 - this.stampScale) * Math.min(1, dt * 14);
+      }
       return;
     }
 
@@ -372,10 +385,9 @@ export class Chapter6CalculusDuel {
     this.powerups = [];
     this.leibniz.expr = "sad";
     this.leibniz.sweating = false;
-    this.stampScale = 2.6;
-    this.shake = 16;
-    sfx.stampThud();
-    sfx.victory(0.24);
+    this.stampShown = false;
+    this.stampScale = 0;
+    this.stampTimer = 9.4;
     this.ui.showDialogue(
       "Royal Society Verdict",
       "After a TOTALLY unbiased inquiry led by Isaac Newton, we conclude Isaac Newton invented Calculus.",
@@ -444,7 +456,7 @@ export class Chapter6CalculusDuel {
     this.shake = 14;
     sfx.gavelRigged();
     this.phase = "rigged_cutscene";
-    this.riggedCutsceneTimer = 3.1;
+    this.riggedCutsceneTimer = 9.6;
     this.ui.showDialogue(
       "Royal Society Inquiry",
       "Newton has launched an 'Independent Investigation' into himself! Newton is chilling. Leibniz is sweating.",
@@ -693,7 +705,7 @@ export class Chapter6CalculusDuel {
     }
 
     // --- Official Royal Society Certification Stamp (Win Screen) ---
-    if (this.phase === "win") {
+    if (this.phase === "win" && this.stampShown) {
       ctx.save();
       ctx.translate(W / 2, H * 0.59);
       ctx.rotate(-0.14);

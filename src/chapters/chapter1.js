@@ -63,10 +63,11 @@ export class Chapter1MercuryLab {
     // Genshin-style sweet-spot tension bar
     this.tension = 50; // 0..100
     this.zoneCenter = 54;
-    this.zoneWidth = 28;
+    this.zoneWidth = 36;
     this.brewTime = 0; // 0 -> WIN_BREW_SECONDS
     this.inZone = false;
     this.graceTimer = 0;
+    this.hasInteracted = false;
 
     this.pouring = false;
     this.pourTilt = 0;
@@ -156,7 +157,10 @@ export class Chapter1MercuryLab {
   }
 
   onPointerDown() {
-    if (this.phase === "play") this.pouring = true;
+    if (this.phase === "play") {
+      this.pouring = true;
+      this.hasInteracted = true;
+    }
   }
 
   onPointerMove() {}
@@ -254,18 +258,17 @@ export class Chapter1MercuryLab {
     // Gently shift the Genshin sweet-spot zone back and forth
     this.zoneCenter = 54 + Math.sin(this.time * 0.95) * 18;
 
-    if (this.graceTimer > 0 && !this.pouring) {
-      this.graceTimer -= dt;
+    // Wait for player's first input before draining/failing
+    if (!this.hasInteracted) {
       return;
     }
-    this.graceTimer = 0;
 
-    // Move tension needle
+    // Move tension needle (gentler speeds for Level 1)
     if (this.pouring) {
-      this.tension += dt * 42;
+      this.tension += dt * 34;
       if (Math.random() < dt * 4) sfx.bloop();
     } else {
-      this.tension -= dt * 32;
+      this.tension -= dt * 24;
     }
 
     // Also allow sober-up fail to breathe for 1.2s
@@ -559,9 +562,49 @@ export class Chapter1MercuryLab {
       ctx.strokeStyle = "#111";
       ctx.lineWidth = 2.5;
       ctx.beginPath();
-      ctx.roundRect(nx - 5, by - 4, 10, bh + 8, 5);
+      ctx.roundRect(nx - 6, by - 6, 12, bh + 12, 6);
       ctx.fill();
       ctx.stroke();
+
+      // Dynamic inline coaching hint right above the needle
+      const halfW = this.zoneWidth / 2;
+      let hintText = "";
+      let hintBg = "#16161d";
+      let hintFg = "#F4C542";
+      if (!this.hasInteracted) {
+        hintText = "HOLD TO POUR ▶";
+        hintBg = "#F4C542";
+        hintFg = "#111111";
+      } else if (this.tension < this.zoneCenter - halfW) {
+        hintText = "HOLD ▶";
+        hintBg = "#F4C542";
+        hintFg = "#111111";
+      } else if (this.tension > this.zoneCenter + halfW) {
+        hintText = "◀ RELEASE";
+        hintBg = "#FF7675";
+        hintFg = "#111111";
+      } else {
+        hintText = "KEEP IT HERE!";
+        hintBg = "#63C74D";
+        hintFg = "#111111";
+      }
+      ctx.save();
+      ctx.font = "800 11px 'Comic Neue', cursive";
+      const htw = ctx.measureText(hintText).width + 18;
+      const hx = Math.max(bx + htw / 2, Math.min(bx + bw - htw / 2, nx));
+      const hy = by - 22 + (!this.hasInteracted ? Math.sin(this.time * 6) * 2.5 : 0);
+      ctx.fillStyle = hintBg;
+      ctx.strokeStyle = "#111111";
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.roundRect(hx - htw / 2, hy - 11, htw, 22, 999);
+      ctx.fill();
+      ctx.stroke();
+      ctx.fillStyle = hintFg;
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText(hintText, hx, hy + 0.5);
+      ctx.restore();
     }
   }
 
