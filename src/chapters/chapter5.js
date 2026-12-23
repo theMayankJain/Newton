@@ -157,6 +157,9 @@ export class Chapter5MintVigilante {
     this.tiptoeAcc = 0;
     this.tiptoeStep = 0;
 
+    // Multi-touch pointer tracking for Left/Right movement buttons
+    this.movePointers = new Map();
+
     // On-screen mobile touch buttons
     this.buttons = [
       { id: "left", label: "◀", x: 52, y: H - 48, r: 28 },
@@ -311,12 +314,18 @@ export class Chapter5MintVigilante {
     return false;
   }
 
-  onPointerDown(cx, cy) {
+  onPointerDown(cx, cy, pointerId = "mouse") {
     if (this.phase !== "street" && this.phase !== "walk_to_boss" && this.phase !== "boss") return;
     for (const b of this.buttons) {
       if (Math.hypot(cx - b.x, cy - b.y) <= b.r + 10) {
-        if (b.id === "left") this.moveLeft = true;
-        if (b.id === "right") this.moveRight = true;
+        if (b.id === "left") {
+          this.movePointers.set(pointerId, "left");
+          this.moveLeft = true;
+        }
+        if (b.id === "right") {
+          this.movePointers.set(pointerId, "right");
+          this.moveRight = true;
+        }
         if (b.id === "jump") this._doJump();
         if (b.id === "punch") this._doAttack("punch");
         if (b.id === "kick") this._doAttack("kick");
@@ -328,7 +337,20 @@ export class Chapter5MintVigilante {
 
   onPointerMove() {}
 
-  onPointerUp() {
+  onPointerUp(cx, cy, pointerId) {
+    if (pointerId !== undefined && this.movePointers.size > 0) {
+      this.movePointers.delete(pointerId);
+      let leftHeld = false;
+      let rightHeld = false;
+      for (const dir of this.movePointers.values()) {
+        if (dir === "left") leftHeld = true;
+        if (dir === "right") rightHeld = true;
+      }
+      this.moveLeft = leftHeld;
+      this.moveRight = rightHeld;
+      return;
+    }
+    this.movePointers.clear();
     this.moveLeft = false;
     this.moveRight = false;
   }
@@ -1227,7 +1249,7 @@ export class Chapter5MintVigilante {
     ctx.save();
     ctx.fillStyle = `rgba(0, 0, 0, ${(0.28 * shadowScale).toFixed(2)})`;
     ctx.beginPath();
-    ctx.ellipse(p.x, GROUND_Y, 34 * shadowScale, 8 * shadowScale, 0, 0, Math.PI * 2);
+    ctx.ellipse(p.x, GROUND_Y + 10, 34 * shadowScale, 8 * shadowScale, 0, 0, Math.PI * 2);
     ctx.fill();
     ctx.restore();
 

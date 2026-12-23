@@ -458,26 +458,27 @@ function handlePointerDown(e) {
   sfx.unlock();
   if (tryAdvanceDialogue()) return;
   const pt = toCanvasCoords(e.clientX, e.clientY);
-  if (chapter.onPointerDown) chapter.onPointerDown(pt.x, pt.y);
+  if (chapter.onPointerDown) chapter.onPointerDown(pt.x, pt.y, e.pointerId);
   chapter.setPointerY(pt.y);
 }
 
 function handlePointerMove(e) {
   const pt = toCanvasCoords(e.clientX, e.clientY);
   if (e.buttons > 0 || e.pointerType === "touch") {
-    if (chapter.onPointerMove) chapter.onPointerMove(pt.x, pt.y);
+    if (chapter.onPointerMove) chapter.onPointerMove(pt.x, pt.y, e.pointerId);
     chapter.setPointerY(pt.y);
   }
 }
 
 function handlePointerUp(e) {
   const pt = toCanvasCoords(e.clientX, e.clientY);
-  if (chapter.onPointerUp) chapter.onPointerUp(pt.x, pt.y);
+  if (chapter.onPointerUp) chapter.onPointerUp(pt.x, pt.y, e.pointerId);
 }
 
 canvas.addEventListener("pointerdown", handlePointerDown);
 canvas.addEventListener("pointermove", handlePointerMove);
 window.addEventListener("pointerup", handlePointerUp);
+window.addEventListener("pointercancel", handlePointerUp);
 
 dialogueBox.addEventListener("pointerdown", (e) => {
   e.stopPropagation();
