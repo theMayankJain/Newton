@@ -391,8 +391,8 @@ function switchChapter(key) {
   mainMenuEl.classList.add("hidden");
   gameMenuWrap?.classList.remove("hidden");
   gameMenuDropdown?.classList.add("hidden");
-  chapter = new CHAPTERS[key](ui, () => advanceFrom(key));
   sfx.stopAmbience();
+  chapter = new CHAPTERS[key](ui, () => advanceFrom(key));
   if (key === "ch4") {
     sfx.stopMusic();
   } else {
