@@ -1247,9 +1247,9 @@ export class Chapter5MintVigilante {
     const jumpHeight = Math.max(0, GROUND_Y - p.y);
     const shadowScale = Math.max(0.45, 1 - jumpHeight / 260);
     ctx.save();
-    ctx.fillStyle = `rgba(0, 0, 0, ${(0.28 * shadowScale).toFixed(2)})`;
+    ctx.fillStyle = `rgba(0, 0, 0, ${(0.42 * shadowScale).toFixed(2)})`;
     ctx.beginPath();
-    ctx.ellipse(p.x, GROUND_Y + 10, 34 * shadowScale, 8 * shadowScale, 0, 0, Math.PI * 2);
+    ctx.ellipse(p.x, GROUND_Y + 22, 42 * shadowScale, 8 * shadowScale, 0, 0, Math.PI * 2);
     ctx.fill();
     ctx.restore();
 
