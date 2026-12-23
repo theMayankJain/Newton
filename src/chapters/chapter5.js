@@ -1221,6 +1221,16 @@ export class Chapter5MintVigilante {
       ? "running"
       : "idle";
 
+    // Grounded shadow (stays on GROUND_Y while Newton jumps)
+    const jumpHeight = Math.max(0, GROUND_Y - p.y);
+    const shadowScale = Math.max(0.45, 1 - jumpHeight / 260);
+    ctx.save();
+    ctx.fillStyle = `rgba(0, 0, 0, ${(0.28 * shadowScale).toFixed(2)})`;
+    ctx.beginPath();
+    ctx.ellipse(p.x, GROUND_Y, 34 * shadowScale, 8 * shadowScale, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+
     ctx.save();
     if (!isRevealStage && p.invuln > 0 && Math.floor(this.time * 16) % 2 === 0) ctx.globalAlpha = 0.5;
     drawPuppet(ctx, {
@@ -1235,7 +1245,7 @@ export class Chapter5MintVigilante {
       tiptoe: isTiptoe,
       leanAngle: isBending ? 0.34 : isTiptoe ? 0.1 : 0,
       armPose,
-      showShadow: true,
+      showShadow: false,
       time: this.time,
     });
     ctx.restore();
