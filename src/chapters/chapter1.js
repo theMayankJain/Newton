@@ -12,7 +12,7 @@ const INTRO_LINES = [
     text: "Step 1 of becoming filthy rich: brew this mercury in the sweet spot until the gold appears!",
     pitch: 245,
     expr: "smug",
-    voice: "ch1_intro_1.wav",
+    voice: "ch1_intro_1.wav?v=2",
   },
   {
     speaker: "Newton",
